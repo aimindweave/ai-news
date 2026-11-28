@@ -1,91 +1,91 @@
 [
   {
-    "title": "Claude Code sabotage: preliminary benchmarking",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "source": "Hacker News",
-    "description": "HN Score: 419 | 145 comments",
+    "description": "HN Score: 882 | 327 comments",
     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "score": 419,
+    "score": 882,
+    "date": "2026-11-28",
+    "category": "AI News"
+  },
+  {
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "source": "Hacker News",
+    "description": "HN Score: 550 | 208 comments",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "score": 550,
+    "date": "2026-11-28",
+    "category": "AI News"
+  },
+  {
+    "title": "Gmail 'Send as' ends January 2027",
+    "source": "Hacker News",
+    "description": "HN Score: 201 | 147 comments",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "score": 201,
+    "date": "2026-11-28",
+    "category": "AI News"
+  },
+  {
+    "title": "Language Modeling Is Compression [pdf]",
+    "source": "Hacker News",
+    "description": "HN Score: 50 | 10 comments",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "score": 50,
+    "date": "2026-11-28",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "source": "Hacker News",
+    "description": "HN Score: 19 | 13 comments",
+    "url": "https://trost.co/venndetta/",
+    "score": 19,
     "date": "2026-11-28",
     "category": "AI News"
   },
   {
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "source": "Hacker News",
-    "description": "HN Score: 121 | 39 comments",
+    "description": "HN Score: 245 | 78 comments",
     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "score": 121,
+    "score": 245,
+    "date": "2026-11-28",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Pippin \u2013 Message your agents from any device",
+    "source": "Hacker News",
+    "description": "HN Score: 9 | 1 comments",
+    "url": "https://pippin.chat",
+    "score": 9,
     "date": "2026-11-28",
     "category": "AI News"
   },
   {
     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
     "source": "Hacker News",
-    "description": "HN Score: 35 | 31 comments",
+    "description": "HN Score: 89 | 73 comments",
     "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "score": 35,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Loom seamlessly combines weaving, knitting and braiding",
-    "source": "Hacker News",
-    "description": "HN Score: 232 | 28 comments",
-    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "score": 232,
+    "score": 89,
     "date": "2026-11-28",
     "category": "AI News"
   },
   {
     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "source": "Hacker News",
-    "description": "HN Score: 520 | 182 comments",
+    "description": "HN Score: 590 | 203 comments",
     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "score": 520,
+    "score": 590,
     "date": "2026-11-28",
     "category": "AI News"
   },
   {
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "title": "Loom seamlessly combines weaving, knitting and braiding",
     "source": "Hacker News",
-    "description": "HN Score: 494 | 316 comments",
-    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "score": 494,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Silently degrading the model's capabilities IS sabotage",
-    "source": "Hacker News",
-    "description": "HN Score: 18 | 3 comments",
-    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "score": 18,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-    "source": "Hacker News",
-    "description": "HN Score: 118 | 35 comments",
-    "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-    "score": 118,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Michael Nielsen took down his book on neural nets",
-    "source": "Hacker News",
-    "description": "HN Score: 622 | 450 comments",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "score": 622,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "If AI takes every job who will buy things?",
-    "source": "Hacker News",
-    "description": "HN Score: 29 | 53 comments",
-    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-    "score": 29,
+    "description": "HN Score: 270 | 40 comments",
+    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+    "score": 270,
     "date": "2026-11-28",
     "category": "AI News"
   }
