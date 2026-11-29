@@ -1,91 +1,91 @@
 [
   {
+    "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
+    "source": "Hacker News",
+    "description": "HN Score: 401 | 195 comments",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "score": 401,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+    "source": "Hacker News",
+    "description": "HN Score: 32 | 17 comments",
+    "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "score": 32,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "source": "Hacker News",
+    "description": "HN Score: 131 | 65 comments",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "score": 131,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "source": "Hacker News",
+    "description": "HN Score: 46 | 16 comments",
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "score": 46,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Study explains why radiation-triggered failures occur in electronics",
+    "source": "Hacker News",
+    "description": "HN Score: 6 | 0 comments",
+    "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+    "score": 6,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
     "title": "Optimizing Rustc's next trait solver",
     "source": "Hacker News",
-    "description": "HN Score: 78 | 4 comments",
+    "description": "HN Score: 191 | 24 comments",
     "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "score": 78,
+    "score": 191,
     "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Gmail 'Send as' ends January 2027",
     "source": "Hacker News",
-    "description": "HN Score: 373 | 213 comments",
+    "description": "HN Score: 529 | 285 comments",
     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "score": 373,
+    "score": 529,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+    "source": "Hacker News",
+    "description": "HN Score: 8 | 6 comments",
+    "url": "https://www.clawdtime.com/",
+    "score": 8,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "source": "Hacker News",
+    "description": "HN Score: 79 | 72 comments",
+    "url": "https://pequalnp.com/pnp",
+    "score": 79,
     "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Silently degrading the model's capabilities is sabotage",
     "source": "Hacker News",
-    "description": "HN Score: 777 | 315 comments",
+    "description": "HN Score: 963 | 374 comments",
     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "score": 777,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-    "source": "Hacker News",
-    "description": "HN Score: 44 | 6 comments",
-    "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-    "score": 44,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Interactive model benchmarks from routing real development work",
-    "source": "Hacker News",
-    "description": "HN Score: 6 | 0 comments",
-    "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
-    "score": 6,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "source": "Hacker News",
-    "description": "HN Score: 957 | 374 comments",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "score": 957,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-    "source": "Hacker News",
-    "description": "HN Score: 47 | 20 comments",
-    "url": "https://trost.co/venndetta/",
-    "score": 47,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Language Modeling Is Compression [pdf]",
-    "source": "Hacker News",
-    "description": "HN Score: 100 | 17 comments",
-    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-    "score": 100,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Pippin \u2013 Message your agents from any device",
-    "source": "Hacker News",
-    "description": "HN Score: 39 | 23 comments",
-    "url": "https://pippin.chat",
-    "score": 39,
-    "date": "2026-11-29",
-    "category": "AI News"
-  },
-  {
-    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "source": "Hacker News",
-    "description": "HN Score: 122 | 89 comments",
-    "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "score": 122,
+    "score": 963,
     "date": "2026-11-29",
     "category": "AI News"
   }
