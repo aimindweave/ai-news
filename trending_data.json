@@ -1,92 +1,92 @@
 [
   {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "title": "Optimizing Rustc's next trait solver",
     "source": "Hacker News",
-    "description": "HN Score: 882 | 327 comments",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "score": 882,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Silently degrading the model's capabilities is sabotage",
-    "source": "Hacker News",
-    "description": "HN Score: 550 | 208 comments",
-    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "score": 550,
-    "date": "2026-11-28",
+    "description": "HN Score: 78 | 4 comments",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "score": 78,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Gmail 'Send as' ends January 2027",
     "source": "Hacker News",
-    "description": "HN Score: 201 | 147 comments",
+    "description": "HN Score: 373 | 213 comments",
     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "score": 201,
-    "date": "2026-11-28",
+    "score": 373,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
-    "title": "Language Modeling Is Compression [pdf]",
+    "title": "Silently degrading the model's capabilities is sabotage",
     "source": "Hacker News",
-    "description": "HN Score: 50 | 10 comments",
-    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-    "score": 50,
-    "date": "2026-11-28",
+    "description": "HN Score: 777 | 315 comments",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "score": 777,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+    "source": "Hacker News",
+    "description": "HN Score: 44 | 6 comments",
+    "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "score": 44,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Interactive model benchmarks from routing real development work",
+    "source": "Hacker News",
+    "description": "HN Score: 6 | 0 comments",
+    "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+    "score": 6,
+    "date": "2026-11-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "source": "Hacker News",
+    "description": "HN Score: 957 | 374 comments",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "score": 957,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
     "source": "Hacker News",
-    "description": "HN Score: 19 | 13 comments",
+    "description": "HN Score: 47 | 20 comments",
     "url": "https://trost.co/venndetta/",
-    "score": 19,
-    "date": "2026-11-28",
+    "score": 47,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "title": "Language Modeling Is Compression [pdf]",
     "source": "Hacker News",
-    "description": "HN Score: 245 | 78 comments",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "score": 245,
-    "date": "2026-11-28",
+    "description": "HN Score: 100 | 17 comments",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "score": 100,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Show HN: Pippin \u2013 Message your agents from any device",
     "source": "Hacker News",
-    "description": "HN Score: 9 | 1 comments",
+    "description": "HN Score: 39 | 23 comments",
     "url": "https://pippin.chat",
-    "score": 9,
-    "date": "2026-11-28",
+    "score": 39,
+    "date": "2026-11-29",
     "category": "AI News"
   },
   {
     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
     "source": "Hacker News",
-    "description": "HN Score: 89 | 73 comments",
+    "description": "HN Score: 122 | 89 comments",
     "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "score": 89,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "source": "Hacker News",
-    "description": "HN Score: 590 | 203 comments",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "score": 590,
-    "date": "2026-11-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Loom seamlessly combines weaving, knitting and braiding",
-    "source": "Hacker News",
-    "description": "HN Score: 270 | 40 comments",
-    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "score": 270,
-    "date": "2026-11-28",
+    "score": 122,
+    "date": "2026-11-29",
     "category": "AI News"
   }
 ]
