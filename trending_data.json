@@ -1,91 +1,91 @@
 [
   {
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "source": "Hacker News",
+    "description": "HN Score: 319 | 441 comments",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "score": 319,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "source": "Hacker News",
+    "description": "HN Score: 124 | 86 comments",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "score": 124,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+    "source": "Hacker News",
+    "description": "HN Score: 30 | 9 comments",
+    "url": "https://www.crowdgpt.net/",
+    "score": 30,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "source": "Hacker News",
+    "description": "HN Score: 428 | 143 comments",
+    "url": "https://weights-as-code.pages.dev/",
+    "score": 428,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+    "source": "Hacker News",
+    "description": "HN Score: 123 | 60 comments",
+    "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+    "score": 123,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "A Visual Guide to Agent Harnesses",
+    "source": "Hacker News",
+    "description": "HN Score: 73 | 8 comments",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "score": 73,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "Compare AI models side by side in a spreadsheet format",
+    "source": "Hacker News",
+    "description": "HN Score: 32 | 10 comments",
+    "url": "https://gentable.ai/",
+    "score": 32,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
+    "title": "The TV Mahjong Game: Straight and to the Point",
+    "source": "Hacker News",
+    "description": "HN Score: 50 | 4 comments",
+    "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+    "score": 50,
+    "date": "2026-11-30",
+    "category": "AI News"
+  },
+  {
     "title": "Claude and I found a dwarf planet candidate",
     "source": "Hacker News",
-    "description": "HN Score: 306 | 127 comments",
+    "description": "HN Score: 512 | 188 comments",
     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "score": 306,
+    "score": 512,
     "date": "2026-11-30",
     "category": "AI News"
   },
   {
-    "title": "If you want failover to work well, use it often",
+    "title": "AI is now smarter than me",
     "source": "Hacker News",
-    "description": "HN Score: 379 | 89 comments",
-    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-    "score": 379,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "New York Ban AI Chatbot Toys for 5 Years",
-    "source": "Hacker News",
-    "description": "HN Score: 107 | 51 comments",
-    "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-    "score": 107,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "source": "Hacker News",
-    "description": "HN Score: 392 | 340 comments",
-    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-    "score": 392,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Why I can't sell you a \u20ac1 email inbox",
-    "source": "Hacker News",
-    "description": "HN Score: 781 | 343 comments",
-    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "score": 781,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Looped Models are Fast Multi-Token Predictors",
-    "source": "Hacker News",
-    "description": "HN Score: 91 | 14 comments",
-    "url": "https://arxiv.org/abs/2611.33896",
-    "score": 91,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
-    "source": "Hacker News",
-    "description": "HN Score: 626 | 304 comments",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "score": 626,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Get a Cable Modem Go to Jail (1999)",
-    "source": "Hacker News",
-    "description": "HN Score: 209 | 93 comments",
-    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-    "score": 209,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "Study explains why radiation-triggered failures occur in electronics",
-    "source": "Hacker News",
-    "description": "HN Score: 61 | 6 comments",
-    "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-    "score": 61,
-    "date": "2026-11-30",
-    "category": "AI News"
-  },
-  {
-    "title": "So you want to build a mainstream formally verifiable language",
-    "source": "Hacker News",
-    "description": "HN Score: 108 | 74 comments",
-    "url": "https://danilafe.com/blog/verifiable_language/",
-    "score": 108,
+    "description": "HN Score: 159 | 161 comments",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "score": 159,
     "date": "2026-11-30",
     "category": "AI News"
   }
