@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "Latent S_0",
+      "name": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "show": "Latent Space",
+      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predi",
+      "release_date": "2026-11-30",
+      "duration_min": 81,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
       "show": "a]6z Podcast",
@@ -131,6 +141,26 @@
       "duration_min": 37,
       "image": "",
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
+    },
+    {
+      "id": "Latent S_1",
+      "name": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "show": "Latent Space",
+      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make",
+      "release_date": "2026-11-27",
+      "duration_min": 32,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
+      "id": "Latent S_2",
+      "name": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "show": "Latent Space",
+      "description": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and out",
+      "release_date": "2026-11-26",
+      "duration_min": 72,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "Practica_0",
