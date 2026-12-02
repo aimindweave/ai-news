@@ -93,17 +93,37 @@
   ],
   "episodes": [
     {
-      "id": "Latent S_0",
-      "name": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "show": "Latent Space",
-      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predi",
-      "release_date": "2026-11-30",
-      "duration_min": 81,
+      "id": "Lex Frid_0",
+      "name": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "show": "Lex Fridman Podcast",
+      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI ",
+      "release_date": "2026-12-01",
+      "duration_min": 228,
       "image": "",
-      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
+    },
+    {
+      "id": "The TWIM_0",
+      "name": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787",
+      "show": "The TWIML AI Podcast",
+      "description": "In this episode, Richard Ho, VP of Hardware at OpenAI, joins us to discuss Jalapeño, the company’s first inference chip, and its bet that flexibility and better utilization can lower inference costs. ",
+      "release_date": "2026-12-01",
+      "duration_min": 61,
+      "image": "",
+      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
       "id": "a]6z Pod_0",
+      "name": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "show": "a]6z Podcast",
+      "description": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mec",
+      "release_date": "2026-12-01",
+      "duration_min": 43,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
       "show": "a]6z Podcast",
       "description": "Founders talk constantly about network effects, flywheels, data moats, and defensibility. But how much of that language actually helps predict which companies win?a16z’s Martin Casado sits d",
@@ -113,22 +133,12 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "Why the Road to Rosie Starts With a Vacuum | Matic",
       "show": "a]6z Podcast",
       "description": "The race to build a robot for the home is increasingly focused on humanoids. Matic is taking the opposite approach: start with one mundane chore, make the robot reliable enough that families actual",
       "release_date": "2026-11-29",
       "duration_min": 18,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "If AI Can Do the Math, What Do the Mathematicians Do?",
-      "show": "a]6z Podcast",
-      "description": "What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years working on a set of math problems. Years later, he gave one of them to an AI model. ",
-      "release_date": "2026-11-28",
-      "duration_min": 91,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
@@ -141,26 +151,6 @@
       "duration_min": 37,
       "image": "",
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
-    },
-    {
-      "id": "Latent S_1",
-      "name": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "show": "Latent Space",
-      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make",
-      "release_date": "2026-11-27",
-      "duration_min": 32,
-      "image": "",
-      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
-    },
-    {
-      "id": "Latent S_2",
-      "name": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "show": "Latent Space",
-      "description": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and out",
-      "release_date": "2026-11-26",
-      "duration_min": 72,
-      "image": "",
-      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "Practica_0",
@@ -203,7 +193,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "The TWIM_0",
+      "id": "The TWIM_1",
       "name": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
       "show": "The TWIML AI Podcast",
       "description": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo. We discuss ",
@@ -223,7 +213,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Lex Frid_0",
+      "id": "Lex Frid_1",
       "name": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
       "show": "Lex Fridman Podcast",
       "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, ",
@@ -243,7 +233,7 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "The TWIM_1",
+      "id": "The TWIM_2",
       "name": "Buying Tokens vs Building an AI Factory with Sadeepa Wijesekara - #785",
       "show": "The TWIML AI Podcast",
       "description": "An AI agent can make many model calls to finish a single job. Some need frontier reasoning. Others can run on an open-weight model, and some involve data that has to stay in-house. How do you decide w",
@@ -263,32 +253,12 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "Lex Frid_1",
+      "id": "Lex Frid_2",
       "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
       "show": "Lex Fridman Podcast",
       "description": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defens",
       "release_date": "2026-11-10",
       "duration_min": 181,
-      "image": "",
-      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
-    },
-    {
-      "id": "The TWIM_2",
-      "name": "Canva Is Tackling AI Design’s Most Frustrating Problem with Stefano Corazza- #784",
-      "show": "The TWIML AI Podcast",
-      "description": "In this episode, Stefano Corazza, head of AI research at Canva, joins us to explore how his team is building custom models and agents around iterative design workflows. We discuss the tradeoffs betwee",
-      "release_date": "2026-11-10",
-      "duration_min": 57,
-      "image": "",
-      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
-    },
-    {
-      "id": "Lex Frid_2",
-      "name": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
-      "show": "Lex Fridman Podcast",
-      "description": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier",
-      "release_date": "2026-10-26",
-      "duration_min": 222,
       "image": "",
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
     },
