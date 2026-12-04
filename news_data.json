@@ -1,5 +1,12 @@
 [
   {
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "source": "TechCrunch",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "date": "2026-12-04"
+  },
+  {
     "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
     "source": "TechCrunch",
     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
@@ -98,10 +105,24 @@
     "date": "2026-12-04"
   },
   {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "source": "TechCrunch",
-    "summary": "'At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.'",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest...",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+    "source": "MIT Tech Review",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to t...",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "source": "MIT Tech Review",
+    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s...",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
     "date": "2026-12-04"
   },
   {
@@ -154,24 +175,17 @@
     "date": "2026-12-04"
   },
   {
-    "title": "The Download: AI\u2019s impacts on cryptography and medicine",
-    "source": "MIT Tech Review",
-    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with ...",
-    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "source": "Wired",
+    "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don\u2019t have much holiday cheer left.",
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
     "date": "2026-12-04"
   },
   {
-    "title": "Securing the enterprise with AI detection and response",
-    "source": "MIT Tech Review",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities,...",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "source": "MIT Tech Review",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic tha...",
-    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "source": "Wired",
+    "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they\u2019re easily digestible for humans.",
+    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
     "date": "2026-12-04"
   },
   {
@@ -228,20 +242,6 @@
     "source": "Wired",
     "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-    "source": "Wired",
-    "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "\u2018Get a Grip!\u2019 David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-    "source": "Wired",
-    "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-    "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
     "date": "2026-12-04"
   },
   {
