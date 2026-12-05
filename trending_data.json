@@ -1,92 +1,92 @@
 [
   {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "source": "Hacker News",
+    "description": "HN Score: 154 | 59 comments",
+    "url": "https://echo.ls/dots-cwc/",
+    "score": 154,
+    "date": "2026-12-05",
+    "category": "AI News"
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+    "source": "Hacker News",
+    "description": "HN Score: 20 | 1 comments",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "score": 20,
+    "date": "2026-12-05",
+    "category": "AI News"
+  },
+  {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "source": "Hacker News",
-    "description": "HN Score: 371 | 242 comments",
+    "description": "HN Score: 776 | 548 comments",
     "url": "https://an.dywa.ng/ecc.html",
-    "score": 371,
-    "date": "2026-12-04",
+    "score": 776,
+    "date": "2026-12-05",
     "category": "AI News"
   },
   {
-    "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
     "source": "Hacker News",
-    "description": "HN Score: 62 | 22 comments",
+    "description": "HN Score: 24 | 3 comments",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "score": 24,
+    "date": "2026-12-05",
+    "category": "AI News"
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "source": "Hacker News",
+    "description": "HN Score: 311 | 175 comments",
     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "score": 62,
-    "date": "2026-12-04",
+    "score": 311,
+    "date": "2026-12-05",
     "category": "AI News"
   },
   {
-    "title": "AI Victory Conditions",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
     "source": "Hacker News",
-    "description": "HN Score: 25 | 35 comments",
-    "url": "https://cottageindustry.ai/p/victory-conditions",
-    "score": 25,
-    "date": "2026-12-04",
+    "description": "HN Score: 65 | 12 comments",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "score": 65,
+    "date": "2026-12-05",
     "category": "AI News"
   },
   {
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "title": "Measuring model capabilities for pacing the frontier",
     "source": "Hacker News",
-    "description": "HN Score: 446 | 241 comments",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "score": 446,
-    "date": "2026-12-04",
-    "category": "AI News"
-  },
-  {
-    "title": "An OS with no threads: The Actor Model",
-    "source": "Hacker News",
-    "description": "HN Score: 245 | 122 comments",
-    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-    "score": 245,
-    "date": "2026-12-04",
-    "category": "AI News"
-  },
-  {
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "source": "Hacker News",
-    "description": "HN Score: 183 | 112 comments",
-    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "score": 183,
-    "date": "2026-12-04",
-    "category": "AI News"
-  },
-  {
-    "title": "How far behind are open-weight models?",
-    "source": "Hacker News",
-    "description": "HN Score: 782 | 610 comments",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "score": 782,
-    "date": "2026-12-04",
-    "category": "AI News"
-  },
-  {
-    "title": "Rex is now available to everyone",
-    "source": "Hacker News",
-    "description": "HN Score: 1032 | 361 comments",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-    "score": 1032,
-    "date": "2026-12-04",
-    "category": "AI News"
-  },
-  {
-    "title": "Plain Text Accounting",
-    "source": "Hacker News",
-    "description": "HN Score: 154 | 58 comments",
-    "url": "https://plaintextaccounting.org/",
-    "score": 154,
-    "date": "2026-12-04",
+    "description": "HN Score: 143 | 69 comments",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "score": 143,
+    "date": "2026-12-05",
     "category": "AI News"
   },
   {
     "title": "Intellectual Debt After Generative AI",
     "source": "Hacker News",
-    "description": "HN Score: 348 | 281 comments",
+    "description": "HN Score: 488 | 345 comments",
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "score": 348,
-    "date": "2026-12-04",
+    "score": 488,
+    "date": "2026-12-05",
+    "category": "AI News"
+  },
+  {
+    "title": "An OS with no threads: The Actor Model",
+    "source": "Hacker News",
+    "description": "HN Score: 299 | 141 comments",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "score": 299,
+    "date": "2026-12-05",
+    "category": "AI News"
+  },
+  {
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "source": "Hacker News",
+    "description": "HN Score: 105 | 35 comments",
+    "url": "https://github.com/needlestack/lest-c64",
+    "score": 105,
+    "date": "2026-12-05",
     "category": "AI News"
   }
 ]
