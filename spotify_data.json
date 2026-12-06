@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "Latent S_0",
+      "name": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "show": "Latent Space",
+      "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team a",
+      "release_date": "2026-12-06",
+      "duration_min": 89,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "Sam Altman: “We’re on the Eve of the Singularity”",
       "show": "a]6z Podcast",
@@ -121,6 +131,26 @@
       "duration_min": 58,
       "image": "",
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
+    },
+    {
+      "id": "Latent S_1",
+      "name": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "show": "Latent Space",
+      "description": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman &amp; Friedman are among the investors who put $1.5 bil",
+      "release_date": "2026-12-04",
+      "duration_min": 75,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
+      "id": "Latent S_2",
+      "name": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "show": "Latent Space",
+      "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new mode",
+      "release_date": "2026-12-04",
+      "duration_min": 123,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "a]6z Pod_2",
