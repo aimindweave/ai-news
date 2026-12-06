@@ -94,6 +94,16 @@
   "episodes": [
     {
       "id": "a]6z Pod_0",
+      "name": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "show": "a]6z Podcast",
+      "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at mac",
+      "release_date": "2026-12-06",
+      "duration_min": 46,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "Who Decides Which AI Model Is Best? | Arena",
       "show": "a]6z Podcast",
       "description": "OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best?For <i>The Method</i>, Sophia Dew visits Arena, where co-founder and CEO Anas",
@@ -113,7 +123,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "The Missile Gap: Building the Arsenal for Modern Warfare",
       "show": "a]6z Podcast",
       "description": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike sy",
@@ -131,16 +141,6 @@
       "duration_min": 54,
       "image": "",
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
-      "show": "a]6z Podcast",
-      "description": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?”a16z’s Olivia Moore sits down wi",
-      "release_date": "2026-12-03",
-      "duration_min": 51,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
       "id": "Lex Frid_0",
