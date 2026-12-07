@@ -1,5 +1,26 @@
 [
   {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "source": "TechCrunch",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "source": "TechCrunch",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "source": "TechCrunch",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "date": "2026-12-07"
+  },
+  {
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "source": "TechCrunch",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
@@ -84,24 +105,17 @@
     "date": "2026-12-07"
   },
   {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "source": "TechCrunch",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds mo...",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
     "date": "2026-12-07"
   },
   {
-    "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-    "source": "TechCrunch",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "source": "TechCrunch",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+    "source": "MIT Tech Review",
+    "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to sys...",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "date": "2026-12-07"
   },
   {
@@ -158,20 +172,6 @@
     "source": "MIT Tech Review",
     "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia s chips were being diverted to China, Jensen Hua...",
     "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
-    "source": "MIT Tech Review",
-    "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hu...",
-    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Building the next cognitive network",
-    "source": "MIT Tech Review",
-    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabili...",
-    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "date": "2026-12-07"
   },
   {
@@ -242,6 +242,13 @@
     "source": "Wired",
     "summary": "Despite a new prohibition, apps that remove people\u2019s clothing using AI are still readily available from within the EU.",
     "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "source": "Ars Technica",
+    "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+    "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
     "date": "2026-12-07"
   },
   {
@@ -340,13 +347,6 @@
     "source": "Ars Technica",
     "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
     "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-    "source": "Ars Technica",
-    "summary": "Amazon says Prime Air drones made \u201chundreds of thousands\u201d of deliveries in 2026.",
-    "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
     "date": "2026-12-07"
   }
 ]
