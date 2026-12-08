@@ -1,64 +1,91 @@
 [
   {
-    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "title": "State of AI 2026 by OpenRouter",
     "source": "Hacker News",
-    "description": "HN Score: 54 | 5 comments",
-    "url": "https://zhoujingyu.com/nedo/",
-    "score": 54,
+    "description": "HN Score: 12 | 1 comments",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "score": 12,
     "date": "2026-12-08",
     "category": "AI News"
   },
   {
-    "title": "Ask HN: Is AI 'Skill' Irrelevant?",
+    "title": "Anthropic makes first payment in record \u00a31.1B settlement",
     "source": "Hacker News",
-    "description": "HN Score: 240 | 222 comments",
-    "url": "https://news.ycombinator.com/item?id=50796504",
-    "score": 240,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "source": "Hacker News",
-    "description": "HN Score: 536 | 146 comments",
-    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "score": 536,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-    "source": "Hacker News",
-    "description": "HN Score: 117 | 51 comments",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-    "score": 117,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code",
-    "source": "Hacker News",
-    "description": "HN Score: 9 | 5 comments",
-    "url": "https://getfrostbyte.dev/?via=hn",
-    "score": 9,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-    "source": "Hacker News",
-    "description": "HN Score: 63 | 15 comments",
-    "url": "https://github.com/gfire-sigs/gvx",
-    "score": 63,
+    "description": "HN Score: 93 | 65 comments",
+    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+    "score": 93,
     "date": "2026-12-08",
     "category": "AI News"
   },
   {
     "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
     "source": "Hacker News",
-    "description": "HN Score: 148 | 61 comments",
+    "description": "HN Score: 613 | 584 comments",
     "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-    "score": 148,
+    "score": 613,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+    "source": "Hacker News",
+    "description": "HN Score: 54 | 27 comments",
+    "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+    "score": 54,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+    "source": "Hacker News",
+    "description": "HN Score: 138 | 22 comments",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "score": 138,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: Is AI 'Skill' Irrelevant?",
+    "source": "Hacker News",
+    "description": "HN Score: 468 | 417 comments",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "score": 468,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Open-weight models don't read PDFs. Their providers do, differently",
+    "source": "Hacker News",
+    "description": "HN Score: 4 | 0 comments",
+    "url": "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/",
+    "score": 4,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "source": "Hacker News",
+    "description": "HN Score: 160 | 22 comments",
+    "url": "https://zhoujingyu.com/nedo/",
+    "score": 160,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "Asked coding agents to record the problems while working, they recorded nothing",
+    "source": "Hacker News",
+    "description": "HN Score: 46 | 18 comments",
+    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+    "score": 46,
+    "date": "2026-12-08",
+    "category": "AI News"
+  },
+  {
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "source": "Hacker News",
+    "description": "HN Score: 3 | 0 comments",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "score": 3,
     "date": "2026-12-08",
     "category": "AI News"
   }
