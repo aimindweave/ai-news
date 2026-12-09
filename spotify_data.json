@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "The TWIM_0",
+      "name": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+      "show": "The TWIML AI Podcast",
+      "description": "Self-attention dominates the compute bill for AI video. On Wan 14B it takes more than 86%, and its cost grows with the square of the token count. Mohsen Ghafoorian of Qualcomm AI Research explains how",
+      "release_date": "2026-12-08",
+      "duration_min": 63,
+      "image": "",
+      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
       "show": "a]6z Podcast",
@@ -153,7 +163,7 @@
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
     },
     {
-      "id": "The TWIM_0",
+      "id": "The TWIM_1",
       "name": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787",
       "show": "The TWIML AI Podcast",
       "description": "In this episode, Richard Ho, VP of Hardware at OpenAI, joins us to discuss Jalapeño, the company’s first inference chip, and its bet that flexibility and better utilization can lower inference costs. ",
@@ -213,7 +223,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "The TWIM_1",
+      "id": "The TWIM_2",
       "name": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
       "show": "The TWIML AI Podcast",
       "description": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo. We discuss ",
@@ -241,16 +251,6 @@
       "duration_min": 44,
       "image": "",
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
-    },
-    {
-      "id": "The TWIM_2",
-      "name": "Buying Tokens vs Building an AI Factory with Sadeepa Wijesekara - #785",
-      "show": "The TWIML AI Podcast",
-      "description": "An AI agent can make many model calls to finish a single job. Some need frontier reasoning. Others can run on an open-weight model, and some involve data that has to stay in-house. How do you decide w",
-      "release_date": "2026-11-17",
-      "duration_min": 58,
-      "image": "",
-      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
       "id": "Lex Frid_2",

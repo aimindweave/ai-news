@@ -1,92 +1,92 @@
 [
   {
-    "title": "State of AI 2026 by OpenRouter",
+    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
     "source": "Hacker News",
-    "description": "HN Score: 12 | 1 comments",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "score": 12,
-    "date": "2026-12-08",
+    "description": "HN Score: 246 | 89 comments",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "score": 246,
+    "date": "2026-12-09",
     "category": "AI News"
   },
   {
-    "title": "Anthropic makes first payment in record \u00a31.1B settlement",
+    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
     "source": "Hacker News",
-    "description": "HN Score: 93 | 65 comments",
-    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-    "score": 93,
-    "date": "2026-12-08",
+    "description": "HN Score: 717 | 501 comments",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "score": 717,
+    "date": "2026-12-09",
+    "category": "AI News"
+  },
+  {
+    "title": "State of AI, 2026",
+    "source": "Hacker News",
+    "description": "HN Score: 343 | 123 comments",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "score": 343,
+    "date": "2026-12-09",
+    "category": "AI News"
+  },
+  {
+    "title": "Local LLM development is here?",
+    "source": "Hacker News",
+    "description": "HN Score: 272 | 291 comments",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "score": 272,
+    "date": "2026-12-09",
+    "category": "AI News"
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "source": "Hacker News",
+    "description": "HN Score: 96 | 31 comments",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "score": 96,
+    "date": "2026-12-09",
+    "category": "AI News"
+  },
+  {
+    "title": "Repair vs. Replace",
+    "source": "Hacker News",
+    "description": "HN Score: 19 | 9 comments",
+    "url": "https://kaverennedy.substack.com/p/repair-vs-replace",
+    "score": 19,
+    "date": "2026-12-09",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+    "source": "Hacker News",
+    "description": "HN Score: 36 | 14 comments",
+    "url": "https://github.com/riseandignite/minimail",
+    "score": 36,
+    "date": "2026-12-09",
     "category": "AI News"
   },
   {
     "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
     "source": "Hacker News",
-    "description": "HN Score: 613 | 584 comments",
+    "description": "HN Score: 746 | 707 comments",
     "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-    "score": 613,
-    "date": "2026-12-08",
+    "score": 746,
+    "date": "2026-12-09",
     "category": "AI News"
   },
   {
-    "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+    "title": "Dial. My Favorite Coding Agent and Project by Far",
     "source": "Hacker News",
-    "description": "HN Score: 54 | 27 comments",
-    "url": "https://norsewanderer.com/blog/BlogDSK7.html",
-    "score": 54,
-    "date": "2026-12-08",
+    "description": "HN Score: 6 | 6 comments",
+    "url": "https://dial.rootatlas.dev/",
+    "score": 6,
+    "date": "2026-12-09",
     "category": "AI News"
   },
   {
     "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
     "source": "Hacker News",
-    "description": "HN Score: 138 | 22 comments",
+    "description": "HN Score: 160 | 27 comments",
     "url": "https://carol-lyh.github.io/Jeveration/",
-    "score": 138,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Is AI 'Skill' Irrelevant?",
-    "source": "Hacker News",
-    "description": "HN Score: 468 | 417 comments",
-    "url": "https://news.ycombinator.com/item?id=50796504",
-    "score": 468,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Open-weight models don't read PDFs. Their providers do, differently",
-    "source": "Hacker News",
-    "description": "HN Score: 4 | 0 comments",
-    "url": "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/",
-    "score": 4,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-    "source": "Hacker News",
-    "description": "HN Score: 160 | 22 comments",
-    "url": "https://zhoujingyu.com/nedo/",
     "score": 160,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "Asked coding agents to record the problems while working, they recorded nothing",
-    "source": "Hacker News",
-    "description": "HN Score: 46 | 18 comments",
-    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-    "score": 46,
-    "date": "2026-12-08",
-    "category": "AI News"
-  },
-  {
-    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
-    "source": "Hacker News",
-    "description": "HN Score: 3 | 0 comments",
-    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
-    "score": 3,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "category": "AI News"
   }
 ]
