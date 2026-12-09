@@ -1,5 +1,47 @@
 [
   {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "source": "TechCrunch",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "source": "TechCrunch",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "source": "TechCrunch",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "source": "TechCrunch",
+    "summary": "Google has launched its own breed of cute little AI helpers.",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+    "source": "TechCrunch",
+    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+    "source": "TechCrunch",
+    "summary": "It s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. We told him s...",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "date": "2026-12-09"
+  },
+  {
     "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
     "source": "TechCrunch",
     "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
@@ -7,7 +49,7 @@
     "date": "2026-12-09"
   },
   {
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
     "source": "TechCrunch",
     "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -63,45 +105,24 @@
     "date": "2026-12-09"
   },
   {
-    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
-    "source": "TechCrunch",
-    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+    "source": "MIT Tech Review",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201cAI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher...",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
     "date": "2026-12-09"
   },
   {
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "source": "TechCrunch",
-    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "title": "Fraud prevention as a catalyst for growth",
+    "source": "MIT Tech Review",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading docum...",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
     "date": "2026-12-09"
   },
   {
-    "title": "Nvidia keeps finding out about chip diversion from journalists",
-    "source": "TechCrunch",
-    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Roblox brings its AI game-creation tool Build to the US",
-    "source": "TechCrunch",
-    "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
-    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "source": "TechCrunch",
-    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Grubhub co-founder\u2019s AI-native food-ordering startup Bites raises $6M",
-    "source": "TechCrunch",
-    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data...",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
     "date": "2026-12-09"
   },
   {
@@ -154,24 +175,17 @@
     "date": "2026-12-09"
   },
   {
-    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
-    "source": "MIT Tech Review",
-    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest...",
-    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "source": "Wired",
+    "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran\u2019s hacking campaign against more than a hundred US water utilities.",
+    "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
     "date": "2026-12-09"
   },
   {
-    "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
-    "source": "MIT Tech Review",
-    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to t...",
-    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "source": "MIT Tech Review",
-    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s...",
-    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "title": "The Ex-Bot Saved Me From Hitting Up My Ex\u2014and Annoying My Friends",
+    "source": "Wired",
+    "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+    "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
     "date": "2026-12-09"
   },
   {
@@ -228,20 +242,6 @@
     "source": "Wired",
     "summary": "Gentlr promises a \u201czero rupture\u201d breakup with the help of an AI replica. It\u2019s a fake startup promoting a horror film\u2014but the future it imagines is already here.",
     "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-    "source": "Wired",
-    "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia\u2019s alleged entanglements.",
-    "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
-    "source": "Wired",
-    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country\u2019s level of emissions by 2030.",
-    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
     "date": "2026-12-09"
   },
   {

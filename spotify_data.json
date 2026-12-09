@@ -93,6 +93,26 @@
   ],
   "episodes": [
     {
+      "id": "The AI P_0",
+      "name": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast Ep. 305  ",
+      "show": "The AI Podcast (NVIDIA)",
+      "description": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical t",
+      "release_date": "2026-12-09",
+      "duration_min": 24,
+      "image": "",
+      "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
+    },
+    {
+      "id": "a]6z Pod_0",
+      "name": "The Parts Bottlenecking American Manufacturing | Amca",
+      "show": "a]6z Podcast",
+      "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.a16z’s Elena Burger",
+      "release_date": "2026-12-09",
+      "duration_min": 43,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
       "id": "The TWIM_0",
       "name": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
       "show": "The TWIML AI Podcast",
@@ -103,7 +123,7 @@
       "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
-      "id": "a]6z Pod_0",
+      "id": "a]6z Pod_1",
       "name": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
       "show": "a]6z Podcast",
       "description": "When Jeffrey Katzenberg first saw Pixar’s <i>Luxo Jr.</i>, he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.Katzenberg looks back at the ",
@@ -113,22 +133,12 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
       "show": "a]6z Podcast",
       "description": "What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says its AI system now prepares his meetings, analyzes the business, suggests decisio",
       "release_date": "2026-12-07",
       "duration_min": 23,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "Sam Altman: “We’re on the Eve of the Singularity”",
-      "show": "a]6z Podcast",
-      "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at mac",
-      "release_date": "2026-12-06",
-      "duration_min": 46,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
@@ -203,7 +213,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "The AI P_0",
+      "id": "The AI P_1",
       "name": "Why Transparency Matters for AI Security | NVIDIA AI Podcast Ep. 304",
       "show": "The AI Podcast (NVIDIA)",
       "description": "&nbsp;Red Hat CTO Chris Wright joins the NVIDIA AI Podcast at GTC Berlin to explain why open source is the foundation for secure AI agents. From Linux in the 1990s to agent security today, he shares w",
@@ -213,7 +223,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "The AI P_1",
+      "id": "The AI P_2",
       "name": "Can Open Source Make AI Agents Safer? | NVIDIA AI Podcast Ep. 303 ",
       "show": "The AI Podcast (NVIDIA)",
       "description": "Hugging Face co-founder Thomas Wolf and ServiceNow’s Amanda Grady, SVP of AI Platform Security, join the NVIDIA AI Podcast to explain how to keep AI agents safe when telling a model “please don’t” is ",
@@ -261,16 +271,6 @@
       "duration_min": 181,
       "image": "",
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
-    },
-    {
-      "id": "The AI P_2",
-      "name": "Inside Instacart's AI-Powered Smart Shopping Cart | NVIDIA AI Podcast Ep. 302",
-      "show": "The AI Podcast (NVIDIA)",
-      "description": "Instacart has 1.6 billion lifetime grocery orders—and is now using that data flywheel to digitize the physical store itself. In this episode, David McIntosh, Chief Connected Stores Officer at Instacar",
-      "release_date": "2026-06-24",
-      "duration_min": 39,
-      "image": "",
-      "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     }
   ]
 }
