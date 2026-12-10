@@ -1,92 +1,92 @@
 [
   {
-    "title": "Theta. The first foundation model of neural networks",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
     "source": "Hacker News",
-    "description": "HN Score: 239 | 101 comments",
+    "description": "HN Score: 185 | 102 comments",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "score": 185,
+    "date": "2026-12-10",
+    "category": "AI News"
+  },
+  {
+    "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+    "source": "Hacker News",
+    "description": "HN Score: 232 | 144 comments",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "score": 232,
+    "date": "2026-12-10",
+    "category": "AI News"
+  },
+  {
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "source": "Hacker News",
+    "description": "HN Score: 160 | 65 comments",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "score": 160,
+    "date": "2026-12-10",
+    "category": "AI News"
+  },
+  {
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "source": "Hacker News",
+    "description": "HN Score: 15 | 6 comments",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "score": 15,
+    "date": "2026-12-10",
+    "category": "AI News"
+  },
+  {
+    "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+    "source": "Hacker News",
+    "description": "HN Score: 534 | 176 comments",
     "url": "https://weightspacelabs.ai/theta/",
-    "score": 239,
-    "date": "2026-12-09",
+    "score": 534,
+    "date": "2026-12-10",
     "category": "AI News"
   },
   {
-    "title": "Why are we taking AI executives seriously?",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
     "source": "Hacker News",
-    "description": "HN Score: 553 | 444 comments",
-    "url": "https://news.ycombinator.com/item?id=50822944",
-    "score": 553,
-    "date": "2026-12-09",
+    "description": "HN Score: 550 | 264 comments",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "score": 550,
+    "date": "2026-12-10",
     "category": "AI News"
   },
   {
-    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
     "source": "Hacker News",
-    "description": "HN Score: 33 | 12 comments",
-    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-    "score": 33,
-    "date": "2026-12-09",
+    "description": "HN Score: 54 | 19 comments",
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "score": 54,
+    "date": "2026-12-10",
     "category": "AI News"
   },
   {
-    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
     "source": "Hacker News",
-    "description": "HN Score: 1024 | 656 comments",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "score": 1024,
-    "date": "2026-12-09",
+    "description": "HN Score: 3 | 0 comments",
+    "url": "https://github.com/apple-aiml-research/ml-simplefold",
+    "score": 3,
+    "date": "2026-12-10",
     "category": "AI News"
   },
   {
-    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
     "source": "Hacker News",
-    "description": "HN Score: 454 | 184 comments",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "score": 454,
-    "date": "2026-12-09",
+    "description": "HN Score: 124 | 71 comments",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "score": 124,
+    "date": "2026-12-10",
     "category": "AI News"
   },
   {
-    "title": "I am curious about the anti-AI motivations",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "source": "Hacker News",
-    "description": "HN Score: 399 | 995 comments",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "score": 399,
-    "date": "2026-12-09",
-    "category": "AI News"
-  },
-  {
-    "title": "State of AI, 2026",
-    "source": "Hacker News",
-    "description": "HN Score: 576 | 192 comments",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "score": 576,
-    "date": "2026-12-09",
-    "category": "AI News"
-  },
-  {
-    "title": "Local LLM development is here?",
-    "source": "Hacker News",
-    "description": "HN Score: 461 | 402 comments",
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "score": 461,
-    "date": "2026-12-09",
-    "category": "AI News"
-  },
-  {
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "source": "Hacker News",
-    "description": "HN Score: 105 | 11 comments",
-    "url": "https://daemonless.io/",
-    "score": 105,
-    "date": "2026-12-09",
-    "category": "AI News"
-  },
-  {
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "source": "Hacker News",
-    "description": "HN Score: 251 | 78 comments",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "score": 251,
-    "date": "2026-12-09",
+    "description": "HN Score: 411 | 135 comments",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "score": 411,
+    "date": "2026-12-10",
     "category": "AI News"
   }
 ]
