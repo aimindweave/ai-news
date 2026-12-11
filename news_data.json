@@ -1,5 +1,33 @@
 [
   {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "source": "TechCrunch",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "source": "TechCrunch",
+    "summary": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sought-after frontier AI researchers.",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "source": "TechCrunch",
+    "summary": "'I don't know if it's criminal activity or just incredible neglience,' Rep. Pat Fallon told reporters. 'It's just nothing good.'",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "source": "TechCrunch",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "date": "2026-12-11"
+  },
+  {
     "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
     "source": "TechCrunch",
     "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
@@ -77,31 +105,24 @@
     "date": "2026-12-11"
   },
   {
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "source": "TechCrunch",
-    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping. Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help peop...",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
     "date": "2026-12-11"
   },
   {
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "source": "TechCrunch",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "source": "MIT Tech Review",
+    "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It\u2019s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakth...",
+    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
     "date": "2026-12-11"
   },
   {
-    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
-    "source": "TechCrunch",
-    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "source": "TechCrunch",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "title": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+    "source": "MIT Tech Review",
+    "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That\u2019s the hope of plenty of doctors and scientists exploring ways to improve IVF using ...",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
     "date": "2026-12-11"
   },
   {
@@ -151,27 +172,6 @@
     "source": "MIT Tech Review",
     "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go\u2014says the model will help machines navigat...",
     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Energy Systems for the Future",
-    "source": "MIT Tech Review",
-    "summary": "",
-    "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "The Download: The retro tech revival and AI\u2019s communication problem",
-    "source": "MIT Tech Review",
-    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over t...",
-    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Why nostalgia and retro tech went mainstream this year",
-    "source": "MIT Tech Review",
-    "summary": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980...",
-    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
     "date": "2026-12-11"
   },
   {

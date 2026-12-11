@@ -93,6 +93,26 @@
   ],
   "episodes": [
     {
+      "id": "Hard For_0",
+      "name": "The Chips at the Center of Everything",
+      "show": "Hard Fork",
+      "description": "What is a chip? Why are they so hard to make? And why did Jensen Huang want so badly to sell Nvidia’s chips to China? This week, we sit down with the Times reporters Tripp Mickle and Erin Griffith ",
+      "release_date": "2026-12-11",
+      "duration_min": 52,
+      "image": "",
+      "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
+    },
+    {
+      "id": "a]6z Pod_0",
+      "name": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "show": "a]6z Podcast",
+      "description": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of ",
+      "release_date": "2026-12-11",
+      "duration_min": 56,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
       "id": "Practica_0",
       "name": "Building Safer AI Agents: Zero Trust & Risk Management",
       "show": "Practical AI",
@@ -103,7 +123,7 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "a]6z Pod_0",
+      "id": "a]6z Pod_1",
       "name": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
       "show": "a]6z Podcast",
       "description": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials?a16z’s Lisha Li sits down with Tac",
@@ -123,7 +143,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "The Parts Bottlenecking American Manufacturing | Amca",
       "show": "a]6z Podcast",
       "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.a16z’s Elena Burger",
@@ -143,17 +163,7 @@
       "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
-      "id": "a]6z Pod_2",
-      "name": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
-      "show": "a]6z Podcast",
-      "description": "When Jeffrey Katzenberg first saw Pixar’s <i>Luxo Jr.</i>, he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.Katzenberg looks back at the ",
-      "release_date": "2026-12-08",
-      "duration_min": 23,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "Hard For_0",
+      "id": "Hard For_1",
       "name": "Can A.I. Help You Get a Second Date?",
       "show": "Hard Fork",
       "description": "Kashmir Hill spent the past few months talking to a man using A.I. in novel ways to help him find love — we sat down with her to find out how it’s working out for him. Then we’re joined by Erin Gri",
@@ -193,7 +203,7 @@
       "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
-      "id": "Hard For_1",
+      "id": "Hard For_2",
       "name": "How A.I. Is Transforming Mathematics",
       "show": "Hard Fork",
       "description": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s ",
@@ -211,16 +221,6 @@
       "duration_min": 56,
       "image": "",
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
-    },
-    {
-      "id": "Hard For_2",
-      "name": "Trump's Mission to Get Jensen Huang Back at Nvidia",
-      "show": "Hard Fork",
-      "description": "Nvidia shocked the world this morning when it announced it would be reinstating Jensen Huang as its chief executive. Max Read, our guest host of “Hard Fork,” called two reporters to make sense of t",
-      "release_date": "2026-11-24",
-      "duration_min": 26,
-      "image": "",
-      "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
       "id": "The AI P_1",
