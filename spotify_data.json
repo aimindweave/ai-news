@@ -93,6 +93,26 @@
   ],
   "episodes": [
     {
+      "id": "Practica_0",
+      "name": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "show": "Practical AI",
+      "description": "\n        How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the c",
+      "release_date": "2026-12-10",
+      "duration_min": 46,
+      "image": "",
+      "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
+    },
+    {
+      "id": "a]6z Pod_0",
+      "name": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+      "show": "a]6z Podcast",
+      "description": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials?a16z’s Lisha Li sits down with Tac",
+      "release_date": "2026-12-10",
+      "duration_min": 49,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
       "id": "The AI P_0",
       "name": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast Ep. 305  ",
       "show": "The AI Podcast (NVIDIA)",
@@ -103,7 +123,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "a]6z Pod_0",
+      "id": "a]6z Pod_1",
       "name": "The Parts Bottlenecking American Manufacturing | Amca",
       "show": "a]6z Podcast",
       "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.a16z’s Elena Burger",
@@ -123,21 +143,11 @@
       "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
       "show": "a]6z Podcast",
       "description": "When Jeffrey Katzenberg first saw Pixar’s <i>Luxo Jr.</i>, he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.Katzenberg looks back at the ",
       "release_date": "2026-12-08",
-      "duration_min": 23,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
-      "show": "a]6z Podcast",
-      "description": "What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says its AI system now prepares his meetings, analyzes the business, suggests decisio",
-      "release_date": "2026-12-07",
       "duration_min": 23,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
@@ -153,7 +163,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Practica_0",
+      "id": "Practica_1",
       "name": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
       "show": "Practical AI",
       "description": "\n        When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to roo",
@@ -193,7 +203,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Practica_1",
+      "id": "Practica_2",
       "name": "Humans in a Post-Human World",
       "show": "Practical AI",
       "description": "\n        I’ve spent more than forty years writing software. AI agents now write it better than I do. My daughter Athena is fourteen and earns straight A’s in high school. How do I help her choose a",
@@ -251,16 +261,6 @@
       "duration_min": 206,
       "image": "",
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
-    },
-    {
-      "id": "Practica_2",
-      "name": "Building Human-Centered AI",
-      "show": "Practical AI",
-      "description": "\n        How can enterprises adopt AI and agentic systems while keeping people, business value, and trust at the center?Chris is joined by Dr. Gautham Pallapa, Principal Director of AI and I",
-      "release_date": "2026-11-19",
-      "duration_min": 44,
-      "image": "",
-      "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
       "id": "Lex Frid_2",
