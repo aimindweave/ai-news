@@ -1,91 +1,46 @@
 [
   {
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus",
     "source": "Hacker News",
-    "description": "HN Score: 146 | 93 comments",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "score": 146,
-    "date": "2026-12-13",
-    "category": "AI News"
-  },
-  {
-    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-    "source": "Hacker News",
-    "description": "HN Score: 34 | 9 comments",
-    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-    "score": 34,
+    "description": "HN Score: 112 | 46 comments",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "score": 112,
     "date": "2026-12-13",
     "category": "AI News"
   },
   {
     "title": "A Brain Tumor Patient's Journey",
     "source": "Hacker News",
-    "description": "HN Score: 67 | 12 comments",
+    "description": "HN Score: 97 | 21 comments",
     "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-    "score": 67,
-    "date": "2026-12-13",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus",
-    "source": "Hacker News",
-    "description": "HN Score: 65 | 19 comments",
-    "url": "https://github.com/tuct/alpstuga-esphome",
-    "score": 65,
+    "score": 97,
     "date": "2026-12-13",
     "category": "AI News"
   },
   {
     "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
     "source": "Hacker News",
-    "description": "HN Score: 16 | 1 comments",
+    "description": "HN Score: 235 | 172 comments",
     "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-    "score": 16,
+    "score": 235,
     "date": "2026-12-13",
     "category": "AI News"
   },
   {
-    "title": "OpenAI reportedly sees major revenue slowdown",
+    "title": "Has anyone written a complex software system with Claude?",
     "source": "Hacker News",
-    "description": "HN Score: 134 | 113 comments",
-    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-    "score": 134,
+    "description": "HN Score: 15 | 14 comments",
+    "url": "https://news.ycombinator.com/item?id=50876719",
+    "score": 15,
     "date": "2026-12-13",
     "category": "AI News"
   },
   {
-    "title": "Search smuggling: AI rigs its research to prove its point",
+    "title": "AI capabilities in theoretical physics outpace attempts to measure them",
     "source": "Hacker News",
-    "description": "HN Score: 704 | 198 comments",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "score": 704,
-    "date": "2026-12-13",
-    "category": "AI News"
-  },
-  {
-    "title": "Railway Websites: host static sites for free",
-    "source": "Hacker News",
-    "description": "HN Score: 59 | 15 comments",
-    "url": "https://blog.railway.com/p/railway-websites",
-    "score": 59,
-    "date": "2026-12-13",
-    "category": "AI News"
-  },
-  {
-    "title": "GPT-6.3 Astra",
-    "source": "Hacker News",
-    "description": "HN Score: 1716 | 968 comments",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "score": 1716,
-    "date": "2026-12-13",
-    "category": "AI News"
-  },
-  {
-    "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
-    "source": "Hacker News",
-    "description": "HN Score: 23 | 4 comments",
-    "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
-    "score": 23,
+    "description": "HN Score: 6 | 3 comments",
+    "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+    "score": 6,
     "date": "2026-12-13",
     "category": "AI News"
   }

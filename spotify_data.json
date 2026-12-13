@@ -94,6 +94,16 @@
   "episodes": [
     {
       "id": "a]6z Pod_0",
+      "name": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "show": "a]6z Podcast",
+      "description": "Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic. With disco",
+      "release_date": "2026-12-13",
+      "duration_min": 69,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
       "show": "a]6z Podcast",
       "description": "What if superintelligence belonged not to one company or government, but to everyone?For <i>The Method</i>, Sophia Dew visits Prime Intellect, where co-founder and CEO Vincent Weisser is bui",
@@ -113,7 +123,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
       "show": "a]6z Podcast",
       "description": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of ",
@@ -131,16 +141,6 @@
       "duration_min": 46,
       "image": "",
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
-      "show": "a]6z Podcast",
-      "description": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials?a16z’s Lisha Li sits down with Tac",
-      "release_date": "2026-12-10",
-      "duration_min": 49,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
       "id": "The AI P_0",
