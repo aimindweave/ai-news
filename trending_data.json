@@ -1,56 +1,92 @@
 [
   {
-    "title": "Young viewers are losing interest in AI-made content",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "source": "Hacker News",
-    "description": "HN Score: 312 | 357 comments",
-    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-    "score": 312,
-    "date": "2026-12-14",
+    "description": "HN Score: 304 | 141 comments",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 304,
+    "date": "2026-12-15",
     "category": "AI News"
   },
   {
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "title": "Haiku Activity and Contract Report, November 2026",
     "source": "Hacker News",
-    "description": "HN Score: 524 | 180 comments",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "score": 524,
-    "date": "2026-12-14",
+    "description": "HN Score: 46 | 12 comments",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "score": 46,
+    "date": "2026-12-15",
     "category": "AI News"
   },
   {
-    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "title": "Gemini Agent",
     "source": "Hacker News",
-    "description": "HN Score: 1 | 0 comments",
-    "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-    "score": 1,
-    "date": "2026-12-14",
+    "description": "HN Score: 468 | 230 comments",
+    "url": "https://gemini.google/overview/agent/",
+    "score": 468,
+    "date": "2026-12-15",
     "category": "AI News"
   },
   {
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
     "source": "Hacker News",
-    "description": "HN Score: 281 | 43 comments",
-    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "score": 281,
-    "date": "2026-12-14",
+    "description": "HN Score: 58 | 50 comments",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "score": 58,
+    "date": "2026-12-15",
     "category": "AI News"
   },
   {
-    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "title": "LLM Memory Calculator",
     "source": "Hacker News",
-    "description": "HN Score: 398 | 254 comments",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "score": 398,
-    "date": "2026-12-14",
+    "description": "HN Score: 76 | 11 comments",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "score": 76,
+    "date": "2026-12-15",
     "category": "AI News"
   },
   {
-    "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
     "source": "Hacker News",
-    "description": "HN Score: 14 | 8 comments",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
-    "score": 14,
-    "date": "2026-12-14",
+    "description": "HN Score: 121 | 135 comments",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "score": 121,
+    "date": "2026-12-15",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+    "source": "Hacker News",
+    "description": "HN Score: 174 | 16 comments",
+    "url": "https://github.com/gradiated/grad",
+    "score": 174,
+    "date": "2026-12-15",
+    "category": "AI News"
+  },
+  {
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "source": "Hacker News",
+    "description": "HN Score: 12 | 1 comments",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "score": 12,
+    "date": "2026-12-15",
+    "category": "AI News"
+  },
+  {
+    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+    "source": "Hacker News",
+    "description": "HN Score: 66 | 38 comments",
+    "url": "https://agentjam.com",
+    "score": 66,
+    "date": "2026-12-15",
+    "category": "AI News"
+  },
+  {
+    "title": "How AI is impacting Math 55 at Harvard",
+    "source": "Hacker News",
+    "description": "HN Score: 89 | 98 comments",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "score": 89,
+    "date": "2026-12-15",
     "category": "AI News"
   }
 ]
