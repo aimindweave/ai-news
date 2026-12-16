@@ -1,5 +1,68 @@
 [
   {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "source": "TechCrunch",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+    "source": "TechCrunch",
+    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "source": "TechCrunch",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "source": "TechCrunch",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "source": "TechCrunch",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "source": "TechCrunch",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "source": "TechCrunch",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+    "source": "TechCrunch",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "source": "TechCrunch",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
     "source": "TechCrunch",
     "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
@@ -9,7 +72,7 @@
   {
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "source": "TechCrunch",
-    "summary": "Muse app will be available only on iOS in India at launch",
+    "summary": "The Muse app will be available only on iOS in India at launch.",
     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "date": "2026-12-16"
   },
@@ -39,69 +102,6 @@
     "source": "TechCrunch",
     "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "source": "TechCrunch",
-    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "AI agents are running into a busywork problem",
-    "source": "TechCrunch",
-    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done.",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "source": "TechCrunch",
-    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "source": "TechCrunch",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "source": "TechCrunch",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "source": "TechCrunch",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
-    "source": "TechCrunch",
-    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-    "source": "TechCrunch",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "source": "TechCrunch",
-    "summary": "Perplexity's pivot to enterprise AI is working.",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
     "date": "2026-12-16"
   },
   {
@@ -175,16 +175,23 @@
     "date": "2026-12-16"
   },
   {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
+    "source": "Wired",
+    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start",
     "source": "Wired",
-    "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+    "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it\u2019s still on track.",
     "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
     "date": "2026-12-16"
   },
   {
     "title": "\u2018I Didn\u2019t Betray Anyone\u2019: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
     "source": "Wired",
-    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup\u2019s latest, humbler fundraising ambitions and Artificial.",
+    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup\u2019s latest, humbler fundraising ambitions, and Artificial.",
     "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
     "date": "2026-12-16"
   },
@@ -238,10 +245,17 @@
     "date": "2026-12-16"
   },
   {
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here\u2019s How It Works",
-    "source": "Wired",
-    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "source": "Ars Technica",
+    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
+    "source": "Ars Technica",
+    "summary": "FTC gets Google to cave to parents\u2019 demands on AI search in schools.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
     "date": "2026-12-16"
   },
   {
@@ -333,20 +347,6 @@
     "source": "Ars Technica",
     "summary": "The new model rolls out across Google's Gemini ecosystem today.",
     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-    "source": "Ars Technica",
-    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-    "source": "Ars Technica",
-    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
     "date": "2026-12-16"
   }
 ]

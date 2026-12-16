@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "The TWIM_0",
+      "name": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+      "show": "The TWIML AI Podcast",
+      "description": "When agent costs climb, the disciplined move is to set a quality bar in your evals and find the cheapest model that clears it. Carlos Guestrin, Stanford professor and creator of XGBoost, argues you ca",
+      "release_date": "2026-12-16",
+      "duration_min": 73,
+      "image": "",
+      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "The Big Ideas Shaping 2027",
       "show": "a]6z Podcast",
@@ -153,7 +163,7 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "The TWIM_0",
+      "id": "The TWIM_1",
       "name": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
       "show": "The TWIML AI Podcast",
       "description": "Self-attention dominates the compute bill for AI video. On Wan 14B it takes more than 86%, and its cost grows with the square of the token count. Mohsen Ghafoorian of Qualcomm AI Research explains how",
@@ -193,7 +203,7 @@
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
     },
     {
-      "id": "The TWIM_1",
+      "id": "The TWIM_2",
       "name": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787",
       "show": "The TWIML AI Podcast",
       "description": "In this episode, Richard Ho, VP of Hardware at OpenAI, joins us to discuss Jalapeño, the company’s first inference chip, and its bet that flexibility and better utilization can lower inference costs. ",
@@ -241,16 +251,6 @@
       "duration_min": 29,
       "image": "",
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
-    },
-    {
-      "id": "The TWIM_2",
-      "name": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
-      "show": "The TWIML AI Podcast",
-      "description": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo. We discuss ",
-      "release_date": "2026-11-24",
-      "duration_min": 70,
-      "image": "",
-      "url": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7"
     },
     {
       "id": "Lex Frid_1",
