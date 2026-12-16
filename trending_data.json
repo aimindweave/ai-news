@@ -1,91 +1,91 @@
 [
   {
-    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+    "title": "AI attack tools are making margin calls on tech debt",
     "source": "Hacker News",
-    "description": "HN Score: 21 | 12 comments",
-    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-    "score": 21,
+    "description": "HN Score: 355 | 225 comments",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "score": 355,
     "date": "2026-12-16",
     "category": "AI News"
   },
   {
-    "title": "AI was cheap until we couldn't work without it",
+    "title": "Way faster lossless compression with LLMs",
     "source": "Hacker News",
-    "description": "HN Score: 74 | 124 comments",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "score": 74,
+    "description": "HN Score: 169 | 89 comments",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "score": 169,
     "date": "2026-12-16",
     "category": "AI News"
   },
   {
     "title": "Go Contributions in the LLM Era",
     "source": "Hacker News",
-    "description": "HN Score: 331 | 114 comments",
+    "description": "HN Score: 486 | 175 comments",
     "url": "https://go.dev/blog/llm-era",
-    "score": 331,
+    "score": 486,
+    "date": "2026-12-16",
+    "category": "AI News"
+  },
+  {
+    "title": "AI was cheap until we couldn't work without it",
+    "source": "Hacker News",
+    "description": "HN Score: 338 | 381 comments",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "score": 338,
+    "date": "2026-12-16",
+    "category": "AI News"
+  },
+  {
+    "title": "OpenAI: Dynamic Weird Machine Programming",
+    "source": "Hacker News",
+    "description": "HN Score: 3 | 3 comments",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "score": 3,
+    "date": "2026-12-16",
+    "category": "AI News"
+  },
+  {
+    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+    "source": "Hacker News",
+    "description": "HN Score: 97 | 49 comments",
+    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "score": 97,
     "date": "2026-12-16",
     "category": "AI News"
   },
   {
     "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
     "source": "Hacker News",
-    "description": "HN Score: 169 | 102 comments",
+    "description": "HN Score: 237 | 123 comments",
     "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "score": 169,
+    "score": 237,
+    "date": "2026-12-16",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
+    "source": "Hacker News",
+    "description": "HN Score: 32 | 12 comments",
+    "url": "https://github.com/yazinsai/localgpt",
+    "score": 32,
+    "date": "2026-12-16",
+    "category": "AI News"
+  },
+  {
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "source": "Hacker News",
+    "description": "HN Score: 81 | 99 comments",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "score": 81,
     "date": "2026-12-16",
     "category": "AI News"
   },
   {
     "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
     "source": "Hacker News",
-    "description": "HN Score: 169 | 74 comments",
+    "description": "HN Score: 182 | 85 comments",
     "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-    "score": 169,
-    "date": "2026-12-16",
-    "category": "AI News"
-  },
-  {
-    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-    "source": "Hacker News",
-    "description": "HN Score: 59 | 48 comments",
-    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-    "score": 59,
-    "date": "2026-12-16",
-    "category": "AI News"
-  },
-  {
-    "title": "Browser in the Agent API",
-    "source": "Hacker News",
-    "description": "HN Score: 91 | 55 comments",
-    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-    "score": 91,
-    "date": "2026-12-16",
-    "category": "AI News"
-  },
-  {
-    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-    "source": "Hacker News",
-    "description": "HN Score: 53 | 3 comments",
-    "url": "https://arxiv.org/abs/2612.19018",
-    "score": 53,
-    "date": "2026-12-16",
-    "category": "AI News"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "source": "Hacker News",
-    "description": "HN Score: 901 | 429 comments",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "score": 901,
-    "date": "2026-12-16",
-    "category": "AI News"
-  },
-  {
-    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-    "source": "Hacker News",
-    "description": "HN Score: 144 | 99 comments",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "score": 144,
+    "score": 182,
     "date": "2026-12-16",
     "category": "AI News"
   }

@@ -94,6 +94,16 @@
   "episodes": [
     {
       "id": "a]6z Pod_0",
+      "name": "The Big Ideas Shaping 2027",
+      "show": "a]6z Podcast",
+      "description": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardw",
+      "release_date": "2026-12-16",
+      "duration_min": 25,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "AI Needs a New Capital Playbook | Alan Waxman",
       "show": "a]6z Podcast",
       "description": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses wh",
@@ -103,22 +113,12 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
       "show": "a]6z Podcast",
       "description": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once.Erik Torenberg a",
       "release_date": "2026-12-14",
       "duration_min": 60,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
-      "show": "a]6z Podcast",
-      "description": "Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic. With disco",
-      "release_date": "2026-12-13",
-      "duration_min": 69,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
