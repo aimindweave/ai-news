@@ -1,91 +1,73 @@
 [
   {
+    "title": "Claude Conjectures",
+    "source": "Hacker News",
+    "description": "HN Score: 175 | 73 comments",
+    "url": "https://www.anthropic.com/conjectures",
+    "score": 175,
+    "date": "2026-12-17",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "source": "Hacker News",
+    "description": "HN Score: 436 | 156 comments",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "score": 436,
+    "date": "2026-12-17",
+    "category": "AI News"
+  },
+  {
+    "title": "1Password Autofill Leaked Name, Email and Card Digits",
+    "source": "Hacker News",
+    "description": "HN Score: 42 | 23 comments",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "score": 42,
+    "date": "2026-12-17",
+    "category": "AI News"
+  },
+  {
     "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
     "source": "Hacker News",
-    "description": "HN Score: 221 | 98 comments",
+    "description": "HN Score: 584 | 288 comments",
     "url": "https://news.ycombinator.com/item?id=50933107",
-    "score": 221,
+    "score": 584,
+    "date": "2026-12-17",
+    "category": "AI News"
+  },
+  {
+    "title": "The campaign to push Northstar web browser into Linux distributions",
+    "source": "Hacker News",
+    "description": "HN Score: 57 | 36 comments",
+    "url": "https://lwn.net/Articles/1102738/",
+    "score": 57,
+    "date": "2026-12-17",
+    "category": "AI News"
+  },
+  {
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "source": "Hacker News",
+    "description": "HN Score: 41 | 90 comments",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "score": 41,
     "date": "2026-12-17",
     "category": "AI News"
   },
   {
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "source": "Hacker News",
-    "description": "HN Score: 345 | 90 comments",
+    "description": "HN Score: 455 | 131 comments",
     "url": "https://wisdomtable.ai/",
-    "score": 345,
+    "score": 455,
     "date": "2026-12-17",
     "category": "AI News"
   },
   {
-    "title": "AI undermines decades of research on effective problem solving",
+    "title": "New Mistral Model",
     "source": "Hacker News",
-    "description": "HN Score: 534 | 223 comments",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "score": 534,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-    "source": "Hacker News",
-    "description": "HN Score: 540 | 142 comments",
-    "url": "https://github.com/saadkamal/opensky",
-    "score": 540,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "source": "Hacker News",
-    "description": "HN Score: 512 | 383 comments",
-    "url": "https://www.allstate.com/serviceupdate",
-    "score": 512,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-    "source": "Hacker News",
-    "description": "HN Score: 170 | 120 comments",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "score": 170,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Rilke in Spain and the Spirit World",
-    "source": "Hacker News",
-    "description": "HN Score: 44 | 1 comments",
-    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-    "score": 44,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-    "source": "Hacker News",
-    "description": "HN Score: 177 | 47 comments",
-    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-    "score": 177,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "I don't want your goddamn Claude output",
-    "source": "Hacker News",
-    "description": "HN Score: 1623 | 730 comments",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "score": 1623,
-    "date": "2026-12-17",
-    "category": "AI News"
-  },
-  {
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "source": "Hacker News",
-    "description": "HN Score: 601 | 235 comments",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "score": 601,
+    "description": "HN Score: 115 | 20 comments",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "score": 115,
     "date": "2026-12-17",
     "category": "AI News"
   }
