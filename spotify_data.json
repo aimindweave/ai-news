@@ -93,6 +93,26 @@
   ],
   "episodes": [
     {
+      "id": "The AI P_0",
+      "name": "What Do Airplanes and AI Factories Have in Common? | NVIDIA AI Podcast Ep. 306",
+      "show": "The AI Podcast (NVIDIA)",
+      "description": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, fr",
+      "release_date": "2026-12-17",
+      "duration_min": 26,
+      "image": "",
+      "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
+    },
+    {
+      "id": "Practica_0",
+      "name": "An AI Agent Walks Into a Bank…",
+      "show": "Practical AI",
+      "description": "\n        Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking a",
+      "release_date": "2026-12-17",
+      "duration_min": 51,
+      "image": "",
+      "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
+    },
+    {
       "id": "The TWIM_0",
       "name": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
       "show": "The TWIML AI Podcast",
@@ -143,7 +163,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Practica_0",
+      "id": "Practica_1",
       "name": "Building Safer AI Agents: Zero Trust & Risk Management",
       "show": "Practical AI",
       "description": "\n        How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the c",
@@ -153,7 +173,7 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "The AI P_0",
+      "id": "The AI P_1",
       "name": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast Ep. 305  ",
       "show": "The AI Podcast (NVIDIA)",
       "description": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical t",
@@ -183,7 +203,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Practica_1",
+      "id": "Practica_2",
       "name": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
       "show": "Practical AI",
       "description": "\n        When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to roo",
@@ -223,30 +243,10 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Practica_2",
-      "name": "Humans in a Post-Human World",
-      "show": "Practical AI",
-      "description": "\n        I’ve spent more than forty years writing software. AI agents now write it better than I do. My daughter Athena is fourteen and earns straight A’s in high school. How do I help her choose a",
-      "release_date": "2026-11-26",
-      "duration_min": 56,
-      "image": "",
-      "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
-    },
-    {
-      "id": "The AI P_1",
+      "id": "The AI P_2",
       "name": "Why Transparency Matters for AI Security | NVIDIA AI Podcast Ep. 304",
       "show": "The AI Podcast (NVIDIA)",
       "description": "&nbsp;Red Hat CTO Chris Wright joins the NVIDIA AI Podcast at GTC Berlin to explain why open source is the foundation for secure AI agents. From Linux in the 1990s to agent security today, he shares w",
-      "release_date": "2026-11-24",
-      "duration_min": 29,
-      "image": "",
-      "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
-    },
-    {
-      "id": "The AI P_2",
-      "name": "Can Open Source Make AI Agents Safer? | NVIDIA AI Podcast Ep. 303 ",
-      "show": "The AI Podcast (NVIDIA)",
-      "description": "Hugging Face co-founder Thomas Wolf and ServiceNow’s Amanda Grady, SVP of AI Platform Security, join the NVIDIA AI Podcast to explain how to keep AI agents safe when telling a model “please don’t” is ",
       "release_date": "2026-11-24",
       "duration_min": 29,
       "image": "",
