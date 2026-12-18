@@ -1,8 +1,15 @@
 [
   {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "source": "TechCrunch",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "date": "2026-12-18"
+  },
+  {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "source": "TechCrunch",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "date": "2026-12-18"
   },
@@ -16,7 +23,7 @@
   {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "source": "TechCrunch",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "date": "2026-12-18"
   },
@@ -98,10 +105,10 @@
     "date": "2026-12-18"
   },
   {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
-    "source": "TechCrunch",
-    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who w...",
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
     "date": "2026-12-18"
   },
   {
@@ -114,7 +121,7 @@
   {
     "title": "The shocking methane math of the data center boom",
     "source": "MIT Tech Review",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, ...",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Goog...",
     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "date": "2026-12-18"
   },
@@ -168,10 +175,10 @@
     "date": "2026-12-18"
   },
   {
-    "title": "Making data security an advantage in the AI era",
-    "source": "MIT Tech Review",
-    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how t...",
-    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "source": "Wired",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
     "date": "2026-12-18"
   },
   {
@@ -191,7 +198,7 @@
   {
     "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
     "source": "Wired",
-    "summary": "As Long as You\u2019re Honest About Your Polycule and Don\u2019t Care if Your Mom Finds Out",
+    "summary": "As long as you\u2019re honest about your polycule and don\u2019t care if your mom finds out.",
     "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
     "date": "2026-12-18"
   },
@@ -238,10 +245,24 @@
     "date": "2026-12-18"
   },
   {
-    "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
-    "source": "Wired",
-    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "source": "Ars Technica",
+    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
+    "source": "Ars Technica",
+    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "source": "Ars Technica",
+    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
     "date": "2026-12-18"
   },
   {
@@ -326,27 +347,6 @@
     "source": "Ars Technica",
     "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
-    "source": "Ars Technica",
-    "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang\u2019s missteps.",
-    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-    "source": "Ars Technica",
-    "summary": "Amazon\u2019s new delivery robots are part of a broader push into robotics, drones.",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Microsoft president says AI models converse using 'language' humans don't understand",
-    "source": "Ars Technica",
-    "summary": "Executive floats pre-release testing or halting of models 'deemed too dangerous.'",
-    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
     "date": "2026-12-18"
   }
 ]
