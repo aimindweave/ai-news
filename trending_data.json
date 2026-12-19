@@ -1,92 +1,92 @@
 [
   {
+    "title": "Expanding our safeguards on AI research",
+    "source": "Hacker News",
+    "description": "HN Score: 152 | 85 comments",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "score": 152,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: How can one help improve open models?",
+    "source": "Hacker News",
+    "description": "HN Score: 62 | 25 comments",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "score": 62,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "source": "Hacker News",
+    "description": "HN Score: 373 | 88 comments",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "score": 373,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
     "title": "GPT\u2011Live\u20111.2 with full-duplex video",
     "source": "Hacker News",
-    "description": "HN Score: 370 | 163 comments",
+    "description": "HN Score: 418 | 190 comments",
     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "score": 370,
-    "date": "2026-12-18",
+    "score": 418,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "Anthropic's Rattle Language",
     "source": "Hacker News",
-    "description": "HN Score: 520 | 336 comments",
+    "description": "HN Score: 606 | 369 comments",
     "url": "https://github.com/anthropics/rattle",
-    "score": 520,
-    "date": "2026-12-18",
+    "score": 606,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "title": "Lies, damned lies, and AI benchmarks",
     "source": "Hacker News",
-    "description": "HN Score: 453 | 169 comments",
+    "description": "HN Score: 509 | 179 comments",
     "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "score": 453,
-    "date": "2026-12-18",
+    "score": 509,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
-    "title": "M 7.1 \u2013 East of Hokkaido, Japan",
+    "title": "DAWG \u2013 Generating transformer layers from scratch (interactive paper)",
     "source": "Hacker News",
-    "description": "HN Score: 142 | 28 comments",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-    "score": 142,
-    "date": "2026-12-18",
+    "description": "HN Score: 28 | 3 comments",
+    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "score": 28,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "Ask HN: What is the point of LICENCE in the AI age?",
     "source": "Hacker News",
-    "description": "HN Score: 120 | 184 comments",
+    "description": "HN Score: 157 | 231 comments",
     "url": "https://news.ycombinator.com/item?id=50954030",
-    "score": 120,
-    "date": "2026-12-18",
+    "score": 157,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "Using Apple's foundation models in Wolfram Language sessions",
     "source": "Hacker News",
-    "description": "HN Score: 81 | 22 comments",
+    "description": "HN Score: 85 | 24 comments",
     "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-    "score": 81,
-    "date": "2026-12-18",
+    "score": 85,
+    "date": "2026-12-19",
     "category": "AI News"
   },
   {
-    "title": "Gmail 'Send as' for third-party accounts is staying",
+    "title": "M 7.1 \u2013 East of Hokkaido, Japan",
     "source": "Hacker News",
-    "description": "HN Score: 493 | 191 comments",
-    "url": "https://support.google.com/mail/answer/17101213?hl=en",
-    "score": 493,
-    "date": "2026-12-18",
-    "category": "AI News"
-  },
-  {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "source": "Hacker News",
-    "description": "HN Score: 270 | 115 comments",
-    "url": "https://github.com/web-casa/divemakeup",
-    "score": 270,
-    "date": "2026-12-18",
-    "category": "AI News"
-  },
-  {
-    "title": "Faster Monte Carlo with Rust's Algebraic Floats",
-    "source": "Hacker News",
-    "description": "HN Score: 16 | 3 comments",
-    "url": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/",
-    "score": 16,
-    "date": "2026-12-18",
-    "category": "AI News"
-  },
-  {
-    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-    "source": "Hacker News",
-    "description": "HN Score: 99 | 55 comments",
-    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-    "score": 99,
-    "date": "2026-12-18",
+    "description": "HN Score: 157 | 32 comments",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "score": 157,
+    "date": "2026-12-19",
     "category": "AI News"
   }
 ]
