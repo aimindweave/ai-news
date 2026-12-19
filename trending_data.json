@@ -1,73 +1,91 @@
 [
   {
-    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
     "source": "Hacker News",
-    "description": "HN Score: 184 | 21 comments",
-    "url": "https://news.ycombinator.com/item?id=50962809",
-    "score": 184,
+    "description": "HN Score: 136 | 28 comments",
+    "url": "https://github.com/the-shop/mitnc",
+    "score": 136,
     "date": "2026-12-19",
     "category": "AI News"
   },
   {
-    "title": "Ask HN: How can one help improve open models?",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "source": "Hacker News",
-    "description": "HN Score: 272 | 89 comments",
-    "url": "https://news.ycombinator.com/item?id=50960937",
-    "score": 272,
+    "description": "HN Score: 548 | 201 comments",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "score": 548,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "source": "Hacker News",
+    "description": "HN Score: 723 | 216 comments",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "score": 723,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "source": "Hacker News",
+    "description": "HN Score: 166 | 112 comments",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "score": 166,
     "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "Anthropic's Rattle Language",
     "source": "Hacker News",
-    "description": "HN Score: 688 | 397 comments",
+    "description": "HN Score: 754 | 416 comments",
     "url": "https://github.com/anthropics/rattle",
-    "score": 688,
+    "score": 754,
     "date": "2026-12-19",
     "category": "AI News"
   },
   {
-    "title": "Expanding our safeguards on AI research",
+    "title": "Ask HN: How can one help improve open models?",
     "source": "Hacker News",
-    "description": "HN Score: 550 | 577 comments",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "score": 550,
+    "description": "HN Score: 361 | 129 comments",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "score": 361,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Linux in the Land of LLMs \u2013 Greg Kroah-Hartman",
+    "source": "Hacker News",
+    "description": "HN Score: 8 | 0 comments",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "score": 8,
     "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "source": "Hacker News",
-    "description": "HN Score: 486 | 120 comments",
+    "description": "HN Score: 536 | 139 comments",
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "score": 486,
+    "score": 536,
+    "date": "2026-12-19",
+    "category": "AI News"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "source": "Hacker News",
+    "description": "HN Score: 635 | 670 comments",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "score": 635,
     "date": "2026-12-19",
     "category": "AI News"
   },
   {
     "title": "GPT\u2011Live\u20111.2 with full-duplex video",
     "source": "Hacker News",
-    "description": "HN Score: 443 | 201 comments",
+    "description": "HN Score: 462 | 204 comments",
     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "score": 443,
-    "date": "2026-12-19",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: ML News \u2013 Hacker News for machine learning related content",
-    "source": "Hacker News",
-    "description": "HN Score: 12 | 6 comments",
-    "url": "https://mlnews.fyi/",
-    "score": 12,
-    "date": "2026-12-19",
-    "category": "AI News"
-  },
-  {
-    "title": "DAWG \u2013 Generating transformer layers from scratch (interactive paper)",
-    "source": "Hacker News",
-    "description": "HN Score: 45 | 7 comments",
-    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-    "score": 45,
+    "score": 462,
     "date": "2026-12-19",
     "category": "AI News"
   }
