@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "Lex Frid_0",
+      "name": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "show": "Lex Fridman Podcast",
+      "description": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"ht",
+      "release_date": "2026-12-20",
+      "duration_min": 160,
+      "image": "",
+      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
       "show": "a]6z Podcast",
@@ -123,6 +133,16 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
+      "id": "Latent S_0",
+      "name": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "show": "Latent Space",
+      "description": "<a href=\"https://youtu.be/5AC_gIAjrtg\"><b>Watch the annotated episode on YouTube</b></a>:    📺 <a href=\"https://youtu.be/5AC_gIAjrtg\">https://youtu.be/5AC_gIAjrtg</a>    When swyx wro",
+      "release_date": "2026-12-18",
+      "duration_min": 55,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_2",
       "name": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
       "show": "a]6z Podcast",
@@ -141,6 +161,26 @@
       "duration_min": 26,
       "image": "",
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
+    },
+    {
+      "id": "Latent S_1",
+      "name": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "show": "Latent Space",
+      "description": "Give an agent a goal. <b>Eliminate every bug in the codebase.</b>    It deletes the repo. Zero bugs. How did it do?    That’s Harrison Chase’s thought experiment. The version we kept ",
+      "release_date": "2026-12-17",
+      "duration_min": 79,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
+      "id": "Latent S_2",
+      "name": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "show": "Latent Space",
+      "description": "<b>What’s the most valuable thing an AI model can do for a biologist?</b> Sam Sinai has a pretty good answer. Save them an experiment.    Sam and Adrian Veres were roommates long before they",
+      "release_date": "2026-12-17",
+      "duration_min": 115,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "Practica_0",
@@ -223,7 +263,7 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "Lex Frid_0",
+      "id": "Lex Frid_1",
       "name": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
       "show": "Lex Fridman Podcast",
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI ",
@@ -253,22 +293,12 @@
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
     },
     {
-      "id": "Lex Frid_1",
+      "id": "Lex Frid_2",
       "name": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
       "show": "Lex Fridman Podcast",
       "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, ",
       "release_date": "2026-11-19",
       "duration_min": 206,
-      "image": "",
-      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
-    },
-    {
-      "id": "Lex Frid_2",
-      "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
-      "show": "Lex Fridman Podcast",
-      "description": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defens",
-      "release_date": "2026-11-10",
-      "duration_min": 181,
       "image": "",
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
     }
