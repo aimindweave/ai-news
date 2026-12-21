@@ -1,92 +1,92 @@
 [
   {
-    "title": "What models do when humanity disappears",
+    "title": "Goodbye, Anthropic",
     "source": "Hacker News",
-    "description": "HN Score: 63 | 27 comments",
-    "url": "https://octopus-os.si/experiments/silent-earth/",
-    "score": 63,
-    "date": "2026-12-20",
+    "description": "HN Score: 704 | 327 comments",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "score": 704,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "source": "Hacker News",
+    "description": "HN Score: 349 | 101 comments",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "score": 349,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "source": "Hacker News",
+    "description": "HN Score: 111 | 56 comments",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "score": 111,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "source": "Hacker News",
+    "description": "HN Score: 242 | 48 comments",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "score": 242,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "source": "Hacker News",
+    "description": "HN Score: 327 | 166 comments",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "score": 327,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "Mixture-of-Loops Transformer",
+    "source": "Hacker News",
+    "description": "HN Score: 67 | 2 comments",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "score": 67,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "source": "Hacker News",
+    "description": "HN Score: 101 | 32 comments",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "score": 101,
+    "date": "2026-12-21",
+    "category": "AI News"
+  },
+  {
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "source": "Hacker News",
+    "description": "HN Score: 110 | 58 comments",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "score": 110,
+    "date": "2026-12-21",
     "category": "AI News"
   },
   {
     "title": "Block Anthropic traffic from your websites",
     "source": "Hacker News",
-    "description": "HN Score: 1333 | 568 comments",
+    "description": "HN Score: 1472 | 612 comments",
     "url": "https://github.com/LEXUGE/robotic",
-    "score": 1333,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-    "source": "Hacker News",
-    "description": "HN Score: 74 | 46 comments",
-    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-    "score": 74,
-    "date": "2026-12-20",
+    "score": 1472,
+    "date": "2026-12-21",
     "category": "AI News"
   },
   {
     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
     "source": "Hacker News",
-    "description": "HN Score: 182 | 67 comments",
+    "description": "HN Score: 240 | 78 comments",
     "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-    "score": 182,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "The reconstructed Simula 1986 standard is now available",
-    "source": "Hacker News",
-    "description": "HN Score: 157 | 19 comments",
-    "url": "https://news.ycombinator.com/item?id=50929628",
-    "score": 157,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "'Strict liability': The legal standard states are using to try to rein in AI",
-    "source": "Hacker News",
-    "description": "HN Score: 8 | 0 comments",
-    "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
-    "score": 8,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Future of AI?",
-    "source": "Hacker News",
-    "description": "HN Score: 149 | 302 comments",
-    "url": "https://news.ycombinator.com/item?id=50977135",
-    "score": 149,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
-    "source": "Hacker News",
-    "description": "HN Score: 4 | 1 comments",
-    "url": "https://tangenteffect.com/posts/the-chefs-won/",
-    "score": 4,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "source": "Hacker News",
-    "description": "HN Score: 2844 | 936 comments",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "score": 2844,
-    "date": "2026-12-20",
-    "category": "AI News"
-  },
-  {
-    "title": "City Wikis could make the internet kinda fun again",
-    "source": "Hacker News",
-    "description": "HN Score: 365 | 120 comments",
-    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "score": 365,
-    "date": "2026-12-20",
+    "score": 240,
+    "date": "2026-12-21",
     "category": "AI News"
   }
 ]
