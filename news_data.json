@@ -1,6 +1,76 @@
 [
   {
-    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+    "source": "TechCrunch",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "source": "TechCrunch",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+    "source": "TechCrunch",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "source": "TechCrunch",
+    "summary": "Pricing will remain the same for both models.",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "source": "TechCrunch",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "source": "TechCrunch",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "source": "TechCrunch",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "source": "TechCrunch",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+    "source": "TechCrunch",
+    "summary": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+    "source": "TechCrunch",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI \u2014 researchers see some blind spots",
     "source": "TechCrunch",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -35,73 +105,10 @@
     "date": "2026-12-21"
   },
   {
-    "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
-    "source": "TechCrunch",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a 'Weird Science' home.",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-    "source": "TechCrunch",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-    "source": "TechCrunch",
-    "summary": "Anthropic said, 'We expect this approach to be unpopular.'",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
-    "source": "TechCrunch",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "source": "TechCrunch",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "source": "TechCrunch",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "source": "TechCrunch",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "source": "TechCrunch",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
-    "source": "TechCrunch",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "source": "TechCrunch",
-    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "source": "MIT Tech Review",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated ...",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
     "date": "2026-12-21"
   },
   {
@@ -114,7 +121,7 @@
   {
     "title": "The six worst technologies of 2026",
     "source": "MIT Tech Review",
-    "summary": "Hello, and welcome to MIT Technologies Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying techn...",
+    "summary": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technol...",
     "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
     "date": "2026-12-21"
   },
@@ -168,10 +175,10 @@
     "date": "2026-12-21"
   },
   {
-    "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
-    "source": "MIT Tech Review",
-    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might...",
-    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "source": "Wired",
+    "summary": "Nvidia CEO Jensen Huang\u2019s affairs galvanized Congress to pass sweeping measures designed to slow China\u2019s development of advanced AI.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
     "date": "2026-12-21"
   },
   {
@@ -238,10 +245,24 @@
     "date": "2026-12-21"
   },
   {
-    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "source": "Wired",
-    "summary": "Books force us to engage with the power conflicts of our world\u2014and urge us to come up with ways to solve them. Judging by the current moment, we\u2019ve got all the incentive we need to keep reading.",
-    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "title": "Vibe coders take on Strava's $80 'Year in Sport' paywall",
+    "source": "Ars Technica",
+    "summary": "Developers are turning free data export into shareable cards.",
+    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "When AI can outthink us, what still makes humans special?",
+    "source": "Ars Technica",
+    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "source": "Ars Technica",
+    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
     "date": "2026-12-21"
   },
   {
@@ -326,27 +347,6 @@
     "source": "Ars Technica",
     "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
     "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Google announces Lyria 4 music AI with more 'creative control'",
-    "source": "Ars Technica",
-    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "The free Gemini Agent begins rolling out in Gemini app today",
-    "source": "Ars Technica",
-    "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-    "source": "Ars Technica",
-    "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
     "date": "2026-12-21"
   }
 ]
