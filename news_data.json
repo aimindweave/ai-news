@@ -1,5 +1,12 @@
 [
   {
+    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+    "source": "TechCrunch",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-21"
+  },
+  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "source": "TechCrunch",
     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -98,10 +105,17 @@
     "date": "2026-12-21"
   },
   {
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "source": "TechCrunch",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "title": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
+    "source": "MIT Tech Review",
+    "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine...",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "The six worst technologies of 2026",
+    "source": "MIT Tech Review",
+    "summary": "Hello, and welcome to MIT Technologies Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying techn...",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
     "date": "2026-12-21"
   },
   {
@@ -161,17 +175,31 @@
     "date": "2026-12-21"
   },
   {
-    "title": "Bots have taken over the internet. The data confirms it",
-    "source": "MIT Tech Review",
-    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wr...",
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "title": "\u2018Artificial\u2019 Roasts AI\u2019s Creators\u2014and Sends a Dark Warning About Its Dangers",
+    "source": "Wired",
+    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
     "date": "2026-12-21"
   },
   {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "source": "MIT Tech Review",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to ho...",
-    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "title": "Why People Hate Data Centers This Time Around",
+    "source": "Wired",
+    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
+    "source": "Wired",
+    "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+    "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "source": "Wired",
+    "summary": "The Atlas 950 is China\u2019s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
     "date": "2026-12-21"
   },
   {
@@ -217,31 +245,10 @@
     "date": "2026-12-21"
   },
   {
-    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-    "source": "Wired",
-    "summary": "As long as you\u2019re honest about your polycule and don\u2019t care if your mom finds out.",
-    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Why Do Feds Care About AI Researchers\u2019 Sex Lives?",
-    "source": "Wired",
-    "summary": "This week on \u201cUncanny Valley,\u201d we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick\u2019s Senate hearing\u2014and answer listeners\u2019 questions.",
-    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China\u2019s",
-    "source": "Wired",
-    "summary": "The just-released models aren\u2019t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
-    "source": "Wired",
-    "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+    "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
+    "source": "Ars Technica",
+    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
     "date": "2026-12-21"
   },
   {
@@ -340,13 +347,6 @@
     "source": "Ars Technica",
     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
-    "source": "Ars Technica",
-    "summary": "Panos Panay hints at smart glasses and various form factors.",
-    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
     "date": "2026-12-21"
   }
 ]
