@@ -1,91 +1,91 @@
 [
   {
+    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+    "source": "Hacker News",
+    "description": "HN Score: 1271 | 369 comments",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "score": 1271,
+    "date": "2026-12-22",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "source": "Hacker News",
+    "description": "HN Score: 880 | 380 comments",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "score": 880,
+    "date": "2026-12-22",
+    "category": "AI News"
+  },
+  {
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "source": "Hacker News",
-    "description": "HN Score: 355 | 145 comments",
+    "description": "HN Score: 997 | 489 comments",
     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "score": 355,
+    "score": 997,
+    "date": "2026-12-22",
+    "category": "AI News"
+  },
+  {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "source": "Hacker News",
+    "description": "HN Score: 959 | 250 comments",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "score": 959,
+    "date": "2026-12-22",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "source": "Hacker News",
+    "description": "HN Score: 792 | 348 comments",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "score": 792,
     "date": "2026-12-22",
     "category": "AI News"
   },
   {
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "source": "Hacker News",
-    "description": "HN Score: 278 | 49 comments",
+    "description": "HN Score: 622 | 96 comments",
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "score": 278,
+    "score": 622,
     "date": "2026-12-22",
     "category": "AI News"
   },
   {
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "source": "Hacker News",
-    "description": "HN Score: 613 | 232 comments",
+    "description": "HN Score: 875 | 257 comments",
     "url": "https://commontraces.org/",
-    "score": 613,
+    "score": 875,
     "date": "2026-12-22",
     "category": "AI News"
   },
   {
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "source": "Hacker News",
-    "description": "HN Score: 194 | 26 comments",
+    "description": "HN Score: 705 | 107 comments",
     "url": "https://news.ycombinator.com/item?id=51000903",
-    "score": 194,
+    "score": 705,
     "date": "2026-12-22",
     "category": "AI News"
   },
   {
-    "title": "Apple Container (2025)",
+    "title": "A Language Model Built by Hand",
     "source": "Hacker News",
-    "description": "HN Score: 180 | 34 comments",
-    "url": "https://github.com/apple/container",
-    "score": 180,
+    "description": "HN Score: 52 | 18 comments",
+    "url": "https://www.vals.ai/research/hand-built-language-model",
+    "score": 52,
     "date": "2026-12-22",
     "category": "AI News"
   },
   {
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "title": "26,435 numbers: how small a neural TTS can get",
     "source": "Hacker News",
-    "description": "HN Score: 27 | 1 comments",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "score": 27,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "source": "Hacker News",
-    "description": "HN Score: 354 | 74 comments",
-    "url": "https://twitter.com/littmath/status/2135122318204526837",
-    "score": 354,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-    "source": "Hacker News",
-    "description": "HN Score: 40 | 14 comments",
-    "url": "https://github.com/vjeux/slean",
-    "score": 40,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "OpenAI Voyager",
-    "source": "Hacker News",
-    "description": "HN Score: 604 | 402 comments",
-    "url": "https://openai.com/index/voyager/",
-    "score": 604,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-    "source": "Hacker News",
-    "description": "HN Score: 299 | 90 comments",
-    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "score": 299,
+    "description": "HN Score: 19 | 2 comments",
+    "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+    "score": 19,
     "date": "2026-12-22",
     "category": "AI News"
   }
