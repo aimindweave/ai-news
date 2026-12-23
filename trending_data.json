@@ -1,91 +1,91 @@
 [
   {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "source": "Hacker News",
+    "description": "HN Score: 48 | 14 comments",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "score": 48,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "source": "Hacker News",
+    "description": "HN Score: 239 | 59 comments",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 239,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
     "title": "Tell HN: Claude Is Stopping My Everything",
     "source": "Hacker News",
-    "description": "HN Score: 237 | 73 comments",
+    "description": "HN Score: 1495 | 643 comments",
     "url": "https://news.ycombinator.com/item?id=51019938",
-    "score": 237,
+    "score": 1495,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Inference Engineering for Decision Models",
+    "source": "Hacker News",
+    "description": "HN Score: 27 | 0 comments",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "score": 27,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic doesn't need you forever",
+    "source": "Hacker News",
+    "description": "HN Score: 133 | 139 comments",
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "score": 133,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+    "source": "Hacker News",
+    "description": "HN Score: 10 | 0 comments",
+    "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+    "score": 10,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "source": "Hacker News",
+    "description": "HN Score: 514 | 155 comments",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "score": 514,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Ask HN: Will 'AI Safety and Guardrails' ultimately lead us to a dystopia?",
     "source": "Hacker News",
-    "description": "HN Score: 97 | 66 comments",
+    "description": "HN Score: 476 | 362 comments",
     "url": "https://news.ycombinator.com/item?id=51020354",
-    "score": 97,
+    "score": 476,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "source": "Hacker News",
+    "description": "HN Score: 162 | 129 comments",
+    "url": "https://yle.fi/a/74-20263893",
+    "score": 162,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "source": "Hacker News",
-    "description": "HN Score: 557 | 61 comments",
+    "description": "HN Score: 784 | 99 comments",
     "url": "https://news.ycombinator.com/item?id=51016411",
-    "score": 557,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Targeted model compression leads to compute multipliers",
-    "source": "Hacker News",
-    "description": "HN Score: 58 | 11 comments",
-    "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-    "score": 58,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
-    "source": "Hacker News",
-    "description": "HN Score: 150 | 109 comments",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "score": 150,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "source": "Hacker News",
-    "description": "HN Score: 1511 | 310 comments",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "score": 1511,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic's Crypto-Notes",
-    "source": "Hacker News",
-    "description": "HN Score: 204 | 84 comments",
-    "url": "https://github.com/anthropics/crypto-notes",
-    "score": 204,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-    "source": "Hacker News",
-    "description": "HN Score: 1711 | 515 comments",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "score": 1711,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "JP Morgan AI Tracker report [pdf]",
-    "source": "Hacker News",
-    "description": "HN Score: 34 | 10 comments",
-    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-    "score": 34,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "You probably want to train your own decision model",
-    "source": "Hacker News",
-    "description": "HN Score: 188 | 42 comments",
-    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-    "score": 188,
+    "score": 784,
     "date": "2026-12-23",
     "category": "AI News"
   }
