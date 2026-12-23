@@ -2,91 +2,91 @@
   {
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "source": "Hacker News",
-    "description": "HN Score: 1020 | 214 comments",
+    "description": "HN Score: 1303 | 261 comments",
     "url": "https://mistral.ai/news/mistral-discovery/",
-    "score": 1020,
-    "date": "2026-12-22",
+    "score": 1303,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "source": "Hacker News",
+    "description": "HN Score: 111 | 9 comments",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "score": 111,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "An update on OpenAI's approach to safety cases",
+    "source": "Hacker News",
+    "description": "HN Score: 50 | 11 comments",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "score": 50,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Anthropic's Crypto-Notes",
     "source": "Hacker News",
-    "description": "HN Score: 59 | 25 comments",
+    "description": "HN Score: 160 | 63 comments",
     "url": "https://github.com/anthropics/crypto-notes",
-    "score": 59,
-    "date": "2026-12-22",
+    "score": 160,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+    "source": "Hacker News",
+    "description": "HN Score: 5 | 0 comments",
+    "url": "https://tools.imuxuan.com/agent-leak-scan/",
+    "score": 5,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "My challenge to everyone making TLA+ model checkers",
     "source": "Hacker News",
-    "description": "HN Score: 27 | 2 comments",
+    "description": "HN Score: 86 | 10 comments",
     "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-    "score": 27,
-    "date": "2026-12-22",
+    "score": 86,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+    "title": "Making AI represent knowledge more accurately using less space",
     "source": "Hacker News",
-    "description": "HN Score: 1631 | 491 comments",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "score": 1631,
-    "date": "2026-12-22",
+    "description": "HN Score: 61 | 9 comments",
+    "url": "https://arxiv.org/abs/2612.32595",
+    "score": 61,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "Ask HN: Where did you move to from Claude Code",
+    "title": "I do not consent to be governed by AI corporations",
     "source": "Hacker News",
-    "description": "HN Score: 1160 | 477 comments",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "score": 1160,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "You probably want to train your own decision model",
-    "source": "Hacker News",
-    "description": "HN Score: 110 | 25 comments",
-    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-    "score": 110,
-    "date": "2026-12-22",
+    "description": "HN Score: 398 | 184 comments",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "score": 398,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Anthropic is speedrunning the 'trust' problem",
     "source": "Hacker News",
-    "description": "HN Score: 153 | 73 comments",
+    "description": "HN Score: 291 | 159 comments",
     "url": "https://news.ycombinator.com/item?id=51010557",
-    "score": 153,
-    "date": "2026-12-22",
+    "score": 291,
+    "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "Claude Opus 5.6 requires data retention by default",
+    "title": "You probably want to train your own decision model",
     "source": "Hacker News",
-    "description": "HN Score: 542 | 249 comments",
-    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-    "score": 542,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "source": "Hacker News",
-    "description": "HN Score: 408 | 412 comments",
-    "url": "https://news.ycombinator.com/item?id=51010756",
-    "score": 408,
-    "date": "2026-12-22",
-    "category": "AI News"
-  },
-  {
-    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "source": "Hacker News",
-    "description": "HN Score: 228 | 90 comments",
-    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-    "score": 228,
-    "date": "2026-12-22",
+    "description": "HN Score: 163 | 38 comments",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "score": 163,
+    "date": "2026-12-23",
     "category": "AI News"
   }
 ]
