@@ -94,6 +94,16 @@
   "episodes": [
     {
       "id": "a]6z Pod_0",
+      "name": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "show": "a]6z Podcast",
+      "description": "For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse” in <i>Snow Crash</i> three decades earlier and was then building Lamina1, a blo",
+      "release_date": "2026-12-23",
+      "duration_min": 78,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "Gemini Is at the Frontier. Now Comes the Product Race.",
       "show": "a]6z Podcast",
       "description": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI ag",
@@ -103,7 +113,7 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "From Xbox to Roblox: The New Rules of Consumer AI",
       "show": "a]6z Podcast",
       "description": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era.Drawing o",
@@ -121,16 +131,6 @@
       "duration_min": 160,
       "image": "",
       "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
-      "show": "a]6z Podcast",
-      "description": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to exam",
-      "release_date": "2026-12-20",
-      "duration_min": 79,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
       "id": "Hard For_0",

@@ -1,91 +1,91 @@
 [
   {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "title": "Tell HN: Claude Is Stopping My Everything",
     "source": "Hacker News",
-    "description": "HN Score: 1303 | 261 comments",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "score": 1303,
+    "description": "HN Score: 237 | 73 comments",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "score": 237,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: Will 'AI Safety and Guardrails' ultimately lead us to a dystopia?",
+    "source": "Hacker News",
+    "description": "HN Score: 97 | 66 comments",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "score": 97,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "source": "Hacker News",
-    "description": "HN Score: 111 | 9 comments",
+    "description": "HN Score: 557 | 61 comments",
     "url": "https://news.ycombinator.com/item?id=51016411",
-    "score": 111,
+    "score": 557,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "An update on OpenAI's approach to safety cases",
+    "title": "Targeted model compression leads to compute multipliers",
     "source": "Hacker News",
-    "description": "HN Score: 50 | 11 comments",
-    "url": "https://openai.com/index/openai-safety-cases-update/",
-    "score": 50,
+    "description": "HN Score: 58 | 11 comments",
+    "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+    "score": 58,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+    "source": "Hacker News",
+    "description": "HN Score: 150 | 109 comments",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "score": 150,
+    "date": "2026-12-23",
+    "category": "AI News"
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "source": "Hacker News",
+    "description": "HN Score: 1511 | 310 comments",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "score": 1511,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "Anthropic's Crypto-Notes",
     "source": "Hacker News",
-    "description": "HN Score: 160 | 63 comments",
+    "description": "HN Score: 204 | 84 comments",
     "url": "https://github.com/anthropics/crypto-notes",
-    "score": 160,
+    "score": 204,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
     "source": "Hacker News",
-    "description": "HN Score: 5 | 0 comments",
-    "url": "https://tools.imuxuan.com/agent-leak-scan/",
-    "score": 5,
+    "description": "HN Score: 1711 | 515 comments",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "score": 1711,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
-    "title": "My challenge to everyone making TLA+ model checkers",
+    "title": "JP Morgan AI Tracker report [pdf]",
     "source": "Hacker News",
-    "description": "HN Score: 86 | 10 comments",
-    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-    "score": 86,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Making AI represent knowledge more accurately using less space",
-    "source": "Hacker News",
-    "description": "HN Score: 61 | 9 comments",
-    "url": "https://arxiv.org/abs/2612.32595",
-    "score": 61,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "I do not consent to be governed by AI corporations",
-    "source": "Hacker News",
-    "description": "HN Score: 398 | 184 comments",
-    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-    "score": 398,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic is speedrunning the 'trust' problem",
-    "source": "Hacker News",
-    "description": "HN Score: 291 | 159 comments",
-    "url": "https://news.ycombinator.com/item?id=51010557",
-    "score": 291,
+    "description": "HN Score: 34 | 10 comments",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "score": 34,
     "date": "2026-12-23",
     "category": "AI News"
   },
   {
     "title": "You probably want to train your own decision model",
     "source": "Hacker News",
-    "description": "HN Score: 163 | 38 comments",
+    "description": "HN Score: 188 | 42 comments",
     "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-    "score": 163,
+    "score": 188,
     "date": "2026-12-23",
     "category": "AI News"
   }
