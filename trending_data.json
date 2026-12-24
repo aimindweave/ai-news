@@ -2,91 +2,91 @@
   {
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
     "source": "Hacker News",
-    "description": "HN Score: 48 | 14 comments",
+    "description": "HN Score: 309 | 152 comments",
     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "score": 48,
-    "date": "2026-12-23",
+    "score": 309,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "source": "Hacker News",
+    "description": "HN Score: 331 | 147 comments",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "score": 331,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "source": "Hacker News",
+    "description": "HN Score: 97 | 51 comments",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "score": 97,
+    "date": "2026-12-24",
     "category": "AI News"
   },
   {
     "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "source": "Hacker News",
-    "description": "HN Score: 239 | 59 comments",
+    "description": "HN Score: 293 | 85 comments",
     "url": "https://github.com/erfanzar/inferrex",
-    "score": 239,
-    "date": "2026-12-23",
+    "score": 293,
+    "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Tell HN: Claude Is Stopping My Everything",
+    "title": "Ono-Sendai Model 7",
     "source": "Hacker News",
-    "description": "HN Score: 1495 | 643 comments",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "score": 1495,
-    "date": "2026-12-23",
+    "description": "HN Score: 11 | 3 comments",
+    "url": "https://runbeyondreality.com/",
+    "score": 11,
+    "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Inference Engineering for Decision Models",
+    "title": "Inference engineering for decision models",
     "source": "Hacker News",
-    "description": "HN Score: 27 | 0 comments",
+    "description": "HN Score: 97 | 9 comments",
     "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-    "score": 27,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic doesn't need you forever",
-    "source": "Hacker News",
-    "description": "HN Score: 133 | 139 comments",
-    "url": "https://news.ycombinator.com/item?id=51025030",
-    "score": 133,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-    "source": "Hacker News",
-    "description": "HN Score: 10 | 0 comments",
-    "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-    "score": 10,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "source": "Hacker News",
-    "description": "HN Score: 514 | 155 comments",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "score": 514,
-    "date": "2026-12-23",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Will 'AI Safety and Guardrails' ultimately lead us to a dystopia?",
-    "source": "Hacker News",
-    "description": "HN Score: 476 | 362 comments",
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "score": 476,
-    "date": "2026-12-23",
+    "score": 97,
+    "date": "2026-12-24",
     "category": "AI News"
   },
   {
     "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
     "source": "Hacker News",
-    "description": "HN Score: 162 | 129 comments",
+    "description": "HN Score: 296 | 320 comments",
     "url": "https://yle.fi/a/74-20263893",
-    "score": 162,
-    "date": "2026-12-23",
+    "score": 296,
+    "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
     "source": "Hacker News",
-    "description": "HN Score: 784 | 99 comments",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "score": 784,
-    "date": "2026-12-23",
+    "description": "HN Score: 7 | 0 comments",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "score": 7,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
+    "source": "Hacker News",
+    "description": "HN Score: 16 | 2 comments",
+    "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+    "score": 16,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "How New York City Was Mapped by Air in 1924",
+    "source": "Hacker News",
+    "description": "HN Score: 40 | 1 comments",
+    "url": "https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924",
+    "score": 40,
+    "date": "2026-12-24",
     "category": "AI News"
   }
 ]
