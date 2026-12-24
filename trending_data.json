@@ -1,91 +1,91 @@
 [
   {
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "title": "New Inkling Interaction Model",
     "source": "Hacker News",
-    "description": "HN Score: 309 | 152 comments",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "score": 309,
+    "description": "HN Score: 46 | 7 comments",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "score": 46,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
     "source": "Hacker News",
-    "description": "HN Score: 331 | 147 comments",
-    "url": "https://news.ycombinator.com/item?id=51027707",
-    "score": 331,
+    "description": "HN Score: 435 | 225 comments",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "score": 435,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "source": "Hacker News",
+    "description": "HN Score: 427 | 194 comments",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "score": 427,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+    "source": "Hacker News",
+    "description": "HN Score: 9 | 2 comments",
+    "url": "https://martinfowler.com/fragments/2026-12-21.html",
+    "score": 9,
+    "date": "2026-12-24",
+    "category": "AI News"
+  },
+  {
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "source": "Hacker News",
+    "description": "HN Score: 88 | 37 comments",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "score": 88,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
     "source": "Hacker News",
-    "description": "HN Score: 97 | 51 comments",
+    "description": "HN Score: 161 | 78 comments",
     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "score": 97,
-    "date": "2026-12-24",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "source": "Hacker News",
-    "description": "HN Score: 293 | 85 comments",
-    "url": "https://github.com/erfanzar/inferrex",
-    "score": 293,
+    "score": 161,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
     "title": "Ono-Sendai Model 7",
     "source": "Hacker News",
-    "description": "HN Score: 11 | 3 comments",
+    "description": "HN Score: 64 | 28 comments",
     "url": "https://runbeyondreality.com/",
-    "score": 11,
+    "score": 64,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Inference engineering for decision models",
+    "title": "Deterministic GPU training and inference with integers instead of floats",
     "source": "Hacker News",
-    "description": "HN Score: 97 | 9 comments",
-    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-    "score": 97,
+    "description": "HN Score: 47 | 12 comments",
+    "url": "https://github.com/dj-haley/nocklayer",
+    "score": 47,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "source": "Hacker News",
-    "description": "HN Score: 296 | 320 comments",
-    "url": "https://yle.fi/a/74-20263893",
-    "score": 296,
+    "description": "HN Score: 317 | 97 comments",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 317,
     "date": "2026-12-24",
     "category": "AI News"
   },
   {
-    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
     "source": "Hacker News",
-    "description": "HN Score: 7 | 0 comments",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-    "score": 7,
-    "date": "2026-12-24",
-    "category": "AI News"
-  },
-  {
-    "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
-    "source": "Hacker News",
-    "description": "HN Score: 16 | 2 comments",
-    "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
-    "score": 16,
-    "date": "2026-12-24",
-    "category": "AI News"
-  },
-  {
-    "title": "How New York City Was Mapped by Air in 1924",
-    "source": "Hacker News",
-    "description": "HN Score: 40 | 1 comments",
-    "url": "https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924",
-    "score": 40,
+    "description": "HN Score: 5 | 0 comments",
+    "url": "https://twitter.com/choblin29/status/2135375741286338975",
+    "score": 5,
     "date": "2026-12-24",
     "category": "AI News"
   }
