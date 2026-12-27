@@ -1,73 +1,91 @@
 [
   {
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
     "source": "Hacker News",
-    "description": "HN Score: 1083 | 423 comments",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "score": 1083,
+    "description": "HN Score: 221 | 147 comments",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "score": 221,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "source": "Hacker News",
+    "description": "HN Score: 97 | 42 comments",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "score": 97,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "source": "Hacker News",
+    "description": "HN Score: 68 | 27 comments",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "score": 68,
     "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "source": "Hacker News",
-    "description": "HN Score: 164 | 109 comments",
+    "description": "HN Score: 398 | 221 comments",
     "url": "https://www.nippon.com/en/articles/-/58275",
-    "score": 164,
+    "score": 398,
     "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "Intel GPU D270: Software Ready for Evolving AI Models",
     "source": "Hacker News",
-    "description": "HN Score: 72 | 30 comments",
+    "description": "HN Score: 121 | 61 comments",
     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "score": 72,
+    "score": 121,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Neural nets, fluids and splats on a 1988 console [video]",
+    "source": "Hacker News",
+    "description": "HN Score: 26 | 4 comments",
+    "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+    "score": 26,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Hacker News",
+    "description": "HN Score: 1145 | 448 comments",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "score": 1145,
     "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
     "source": "Hacker News",
-    "description": "HN Score: 241 | 71 comments",
+    "description": "HN Score: 260 | 86 comments",
     "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "score": 241,
+    "score": 260,
     "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
     "source": "Hacker News",
-    "description": "HN Score: 207 | 86 comments",
+    "description": "HN Score: 214 | 93 comments",
     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "score": 207,
+    "score": 214,
     "date": "2026-12-27",
     "category": "AI News"
   },
   {
-    "title": "OSAI Defense",
+    "title": "I Got an E-Ink Keychain Thing",
     "source": "Hacker News",
-    "description": "HN Score: 148 | 37 comments",
-    "url": "https://osaidefense.org/",
-    "score": 148,
-    "date": "2026-12-27",
-    "category": "AI News"
-  },
-  {
-    "title": "CosyAI: Cooperative Self-Hosting",
-    "source": "Hacker News",
-    "description": "HN Score: 150 | 43 comments",
-    "url": "https://cosyai.org/cooperative-self-hosting/",
-    "score": 150,
-    "date": "2026-12-27",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: How are you hoping to build a business in the AI era?",
-    "source": "Hacker News",
-    "description": "HN Score: 195 | 287 comments",
-    "url": "https://news.ycombinator.com/item?id=51063812",
-    "score": 195,
+    "description": "HN Score: 30 | 3 comments",
+    "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+    "score": 30,
     "date": "2026-12-27",
     "category": "AI News"
   }

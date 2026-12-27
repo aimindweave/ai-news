@@ -93,6 +93,16 @@
   ],
   "episodes": [
     {
+      "id": "Latent S_0",
+      "name": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "show": "Latent Space",
+      "description": "<a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E\"><b>Watch the annotated video on YouTube</b></a> for the replay chart, the Mountain Car demo and the attention experiment.    <b>“Models ",
+      "release_date": "2026-12-26",
+      "duration_min": 92,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "Hard For_0",
       "name": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
       "show": "Hard Fork",
@@ -113,6 +123,16 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
+      "id": "Latent S_1",
+      "name": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "show": "Latent Space",
+      "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.    If you can, <a href=\"https://www.yout",
+      "release_date": "2026-12-24",
+      "duration_min": 84,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_1",
       "name": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
       "show": "a]6z Podcast",
@@ -131,6 +151,16 @@
       "duration_min": 78,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "Latent S_2",
+      "name": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "show": "Latent Space",
+      "description": "<b>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman",
+      "release_date": "2026-12-21",
+      "duration_min": 68,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "Lex Frid_0",
