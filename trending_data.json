@@ -2,91 +2,64 @@
   {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "source": "Hacker News",
-    "description": "HN Score: 681 | 284 comments",
+    "description": "HN Score: 894 | 368 comments",
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "score": 681,
-    "date": "2026-12-26",
+    "score": 894,
+    "date": "2026-12-27",
     "category": "AI News"
   },
   {
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "title": "New Model Decay",
     "source": "Hacker News",
-    "description": "HN Score: 127 | 52 comments",
-    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "score": 127,
-    "date": "2026-12-26",
+    "description": "HN Score: 7 | 2 comments",
+    "url": "https://jeremycai.com/writing/new-model-decay",
+    "score": 7,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+    "source": "Hacker News",
+    "description": "HN Score: 7 | 0 comments",
+    "url": "https://osaidefense.org/",
+    "score": 7,
+    "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
     "source": "Hacker News",
-    "description": "HN Score: 139 | 26 comments",
+    "description": "HN Score: 199 | 50 comments",
     "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "score": 139,
-    "date": "2026-12-26",
+    "score": 199,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "source": "Hacker News",
+    "description": "HN Score: 167 | 77 comments",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "score": 167,
+    "date": "2026-12-27",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: How Would AI Smell?",
+    "source": "Hacker News",
+    "description": "HN Score: 38 | 49 comments",
+    "url": "https://news.ycombinator.com/item?id=51069669",
+    "score": 38,
+    "date": "2026-12-27",
     "category": "AI News"
   },
   {
     "title": "CosyAI: Cooperative Self-Hosting",
     "source": "Hacker News",
-    "description": "HN Score: 93 | 31 comments",
+    "description": "HN Score: 138 | 39 comments",
     "url": "https://cosyai.org/cooperative-self-hosting/",
-    "score": 93,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: WholeChip \u2013 Swift Metal 4.1 FP8 training (2.1\u20132.4\u00d7 MLX) & M6 probes",
-    "source": "Hacker News",
-    "description": "HN Score: 14 | 2 comments",
-    "url": "https://github.com/RavenscarAI/WholeChip",
-    "score": 14,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "source": "Hacker News",
-    "description": "HN Score: 172 | 184 comments",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "score": 172,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-    "source": "Hacker News",
-    "description": "HN Score: 21 | 39 comments",
-    "url": "https://news.ycombinator.com/item?id=51066065",
-    "score": 21,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: How are you hoping to build a business in the AI era?",
-    "source": "Hacker News",
-    "description": "HN Score: 157 | 188 comments",
-    "url": "https://news.ycombinator.com/item?id=51063812",
-    "score": 157,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "source": "Hacker News",
-    "description": "HN Score: 215 | 129 comments",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "score": 215,
-    "date": "2026-12-26",
-    "category": "AI News"
-  },
-  {
-    "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-    "source": "Hacker News",
-    "description": "HN Score: 6 | 0 comments",
-    "url": "https://github.com/MuhammadSadiyev/zllm",
-    "score": 6,
-    "date": "2026-12-26",
+    "score": 138,
+    "date": "2026-12-27",
     "category": "AI News"
   }
 ]
