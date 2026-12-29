@@ -94,6 +94,16 @@
   "episodes": [
     {
       "id": "a]6z Pod_0",
+      "name": "REPLAY: Designing a Culture of Reinvention [2020]",
+      "show": "a]6z Podcast",
+      "description": "Netflix went from mailing DVDs to streaming and then to making its own shows. In this conversation recorded for the Commonwealth Club of California, Netflix co-founder Reed Hastings joins Ben Horow",
+      "release_date": "2026-12-29",
+      "duration_min": 42,
+      "image": "",
+      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "a]6z Pod_1",
       "name": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
       "show": "a]6z Podcast",
       "description": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor",
@@ -113,22 +123,12 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "a]6z Pod_1",
+      "id": "a]6z Pod_2",
       "name": "REPLAY: Inside Apple Software Design [2019]",
       "show": "a]6z Podcast",
       "description": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed so",
       "release_date": "2026-12-25",
       "duration_min": 97,
-      "image": "",
-      "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
-    },
-    {
-      "id": "a]6z Pod_2",
-      "name": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
-      "show": "a]6z Podcast",
-      "description": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from wor",
-      "release_date": "2026-12-24",
-      "duration_min": 42,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
