@@ -1,83 +1,92 @@
 [
   {
-    "title": "SomebodyGPT \u2013 Humans Replace AI",
+    "title": "Time to DeClaude",
     "source": "Hacker News",
-    "description": "HN Score: 222 | 112 comments",
-    "url": "https://somebodygpt.com/",
-    "score": 222,
-    "date": "2026-12-28",
+    "description": "HN Score: 1003 | 216 comments",
+    "url": "https://de-claude.net/",
+    "score": 1003,
+    "date": "2026-12-29",
     "category": "AI News"
   },
   {
-    "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
     "source": "Hacker News",
-    "description": "HN Score: 529 | 147 comments",
+    "description": "HN Score: 539 | 255 comments",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "score": 539,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Check if Claude's trojan ran on your device",
+    "source": "Hacker News",
+    "description": "HN Score: 571 | 178 comments",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "score": 571,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Fraude \u2013 Anthropic Wall of Shame",
+    "source": "Hacker News",
+    "description": "HN Score: 317 | 65 comments",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "score": 317,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "What will enter the public domain in 2027?",
+    "source": "Hacker News",
+    "description": "HN Score: 252 | 73 comments",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "score": 252,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "source": "Hacker News",
+    "description": "HN Score: 94 | 28 comments",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "score": 94,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Lockfree Programming: A Mental Model",
+    "source": "Hacker News",
+    "description": "HN Score: 18 | 1 comments",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "score": 18,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "source": "Hacker News",
+    "description": "HN Score: 38 | 8 comments",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "score": 38,
+    "date": "2026-12-29",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "source": "Hacker News",
+    "description": "HN Score: 1775 | 522 comments",
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "score": 529,
-    "date": "2026-12-28",
+    "score": 1775,
+    "date": "2026-12-29",
     "category": "AI News"
   },
   {
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "source": "Hacker News",
-    "description": "HN Score: 2112 | 589 comments",
+    "description": "HN Score: 2860 | 755 comments",
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "score": 2112,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "source": "Hacker News",
-    "description": "HN Score: 170 | 121 comments",
-    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "score": 170,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Model_Citizens: 40th Chaos Communication Congress",
-    "source": "Hacker News",
-    "description": "HN Score: 287 | 132 comments",
-    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "score": 287,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-    "source": "Hacker News",
-    "description": "HN Score: 424 | 329 comments",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "score": 424,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "source": "Hacker News",
-    "description": "HN Score: 102 | 30 comments",
-    "url": "https://echo.ls/smb1-ace/",
-    "score": 102,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Anthropic engineer: 'Claude should be allowed to kill in some circumstances'",
-    "source": "Hacker News",
-    "description": "HN Score: 527 | 370 comments",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "score": 527,
-    "date": "2026-12-28",
-    "category": "AI News"
-  },
-  {
-    "title": "Why AI labs want to slow down",
-    "source": "Hacker News",
-    "description": "HN Score: 5 | 1 comments",
-    "url": "https://twitter.com/machinestein/status/2137566095917846733",
-    "score": 5,
-    "date": "2026-12-28",
+    "score": 2860,
+    "date": "2026-12-29",
     "category": "AI News"
   }
 ]
