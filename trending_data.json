@@ -1,91 +1,91 @@
 [
   {
+    "title": "localhost has automatic subdomains",
+    "source": "Hacker News",
+    "description": "HN Score: 746 | 167 comments",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "score": 746,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "source": "Hacker News",
+    "description": "HN Score: 184 | 57 comments",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "score": 184,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Fil-C's Legacy Capability Models",
+    "source": "Hacker News",
+    "description": "HN Score: 24 | 1 comments",
+    "url": "https://fil-c.org/legacy_capability_models",
+    "score": 24,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+    "source": "Hacker News",
+    "description": "HN Score: 14 | 5 comments",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "score": 14,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "source": "Hacker News",
+    "description": "HN Score: 266 | 557 comments",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "score": 266,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Public Domain Day 2027 in Literature",
+    "source": "Hacker News",
+    "description": "HN Score: 149 | 29 comments",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "score": 149,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "source": "Hacker News",
+    "description": "HN Score: 7 | 0 comments",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "score": 7,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
+    "title": "Crusader Kings III and AI Use",
+    "source": "Hacker News",
+    "description": "HN Score: 82 | 98 comments",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "score": 82,
+    "date": "2027-01-01",
+    "category": "AI News"
+  },
+  {
     "title": "River-1-Base: 2.66T-parameter open-weight model",
     "source": "Hacker News",
-    "description": "HN Score: 897 | 224 comments",
+    "description": "HN Score: 1053 | 261 comments",
     "url": "https://river.ai/river-1-base",
-    "score": 897,
+    "score": 1053,
     "date": "2027-01-01",
     "category": "AI News"
   },
   {
-    "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
     "source": "Hacker News",
-    "description": "HN Score: 93 | 27 comments",
-    "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-    "score": 93,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser",
-    "source": "Hacker News",
-    "description": "HN Score: 25 | 2 comments",
-    "url": "https://omalled.com/projects/apps/uncraq/",
-    "score": 25,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Humans will walk on the Moon again before HS2 is finished",
-    "source": "Hacker News",
-    "description": "HN Score: 117 | 160 comments",
-    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-    "score": 117,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Ask HN: Good alternatives to Claude?",
-    "source": "Hacker News",
-    "description": "HN Score: 401 | 254 comments",
-    "url": "https://news.ycombinator.com/item?id=51139409",
-    "score": 401,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Nice Plaintext Formats",
-    "source": "Hacker News",
-    "description": "HN Score: 144 | 75 comments",
-    "url": "https://aartaka.me/plaintext-formats.html",
-    "score": 144,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Claude Sift Beacon Evidence",
-    "source": "Hacker News",
-    "description": "HN Score: 915 | 613 comments",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "score": 915,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "source": "Hacker News",
-    "description": "HN Score: 203 | 144 comments",
-    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "score": 203,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "source": "Hacker News",
-    "description": "HN Score: 1421 | 490 comments",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "score": 1421,
-    "date": "2027-01-01",
-    "category": "AI News"
-  },
-  {
-    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "source": "Hacker News",
-    "description": "HN Score: 60 | 12 comments",
-    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "score": 60,
+    "description": "HN Score: 394 | 346 comments",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "score": 394,
     "date": "2027-01-01",
     "category": "AI News"
   }
