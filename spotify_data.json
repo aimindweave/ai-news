@@ -93,6 +93,26 @@
   ],
   "episodes": [
     {
+      "id": "Lex Frid_0",
+      "name": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "show": "Lex Fridman Podcast",
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has",
+      "release_date": "2026-12-31",
+      "duration_min": 167,
+      "image": "",
+      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
+    },
+    {
+      "id": "Latent S_0",
+      "name": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "show": "Latent Space",
+      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.    Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that l",
+      "release_date": "2026-12-31",
+      "duration_min": 55,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_0",
       "name": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
       "show": "a]6z Podcast",
@@ -103,6 +123,16 @@
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
     },
     {
+      "id": "Latent S_1",
+      "name": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "show": "Latent Space",
+      "description": "<a href=\"https://www.commure.com/\">Commure</a>’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI ",
+      "release_date": "2026-12-30",
+      "duration_min": 86,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
+    },
+    {
       "id": "a]6z Pod_1",
       "name": "REPLAY: Straight Outta Compton, The Interview [2015]",
       "show": "a]6z Podcast",
@@ -111,6 +141,16 @@
       "duration_min": 47,
       "image": "",
       "url": "https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "id": "Latent S_2",
+      "name": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "show": "Latent Space",
+      "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?    Kwindla Hultman Kram",
+      "release_date": "2026-12-29",
+      "duration_min": 76,
+      "image": "",
+      "url": "https://open.spotify.com/show/4vS0Dq8G7Q2lRqAR8BMBWC"
     },
     {
       "id": "a]6z Pod_2",
@@ -133,7 +173,7 @@
       "url": "https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT"
     },
     {
-      "id": "Lex Frid_0",
+      "id": "Lex Frid_1",
       "name": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
       "show": "Lex Fridman Podcast",
       "description": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"ht",
@@ -233,7 +273,7 @@
       "url": "https://open.spotify.com/show/1LaCr5TFAgYPK5qHjP3XDp"
     },
     {
-      "id": "Lex Frid_1",
+      "id": "Lex Frid_2",
       "name": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
       "show": "Lex Fridman Podcast",
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI ",
@@ -261,16 +301,6 @@
       "duration_min": 29,
       "image": "",
       "url": "https://open.spotify.com/show/0e1X4kJVfwQRPF8lZzqqfX"
-    },
-    {
-      "id": "Lex Frid_2",
-      "name": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
-      "show": "Lex Fridman Podcast",
-      "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, ",
-      "release_date": "2026-11-19",
-      "duration_min": 206,
-      "image": "",
-      "url": "https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"
     }
   ]
 }
