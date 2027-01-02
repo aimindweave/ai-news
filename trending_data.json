@@ -1,91 +1,91 @@
 [
   {
+    "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+    "source": "Hacker News",
+    "description": "HN Score: 72 | 18 comments",
+    "url": "https://www.polygon.com/public-domain-list-2027/",
+    "score": 72,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
+    "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+    "source": "Hacker News",
+    "description": "HN Score: 261 | 76 comments",
+    "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+    "score": 261,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
+    "title": "Old Dell Optiplex running 27B model at 15 tps",
+    "source": "Hacker News",
+    "description": "HN Score: 88 | 73 comments",
+    "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+    "score": 88,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
+    "title": "Amazon loads its lorries onto trains to cross the Alps",
+    "source": "Hacker News",
+    "description": "HN Score: 53 | 23 comments",
+    "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+    "score": 53,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
     "title": "Ask HN: What tools are you using to avoid AI lock in?",
     "source": "Hacker News",
-    "description": "HN Score: 576 | 504 comments",
+    "description": "HN Score: 708 | 634 comments",
     "url": "https://news.ycombinator.com/item?id=51147014",
-    "score": 576,
+    "score": 708,
     "date": "2027-01-02",
     "category": "AI News"
   },
   {
-    "title": "2026 in LLMs: The year of tools in a loop",
+    "title": "AI doesn't seem to have lifted productivity",
     "source": "Hacker News",
-    "description": "HN Score: 280 | 138 comments",
-    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-    "score": 280,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "Turn your Mermaid architecture into claymotion",
-    "source": "Hacker News",
-    "description": "HN Score: 145 | 14 comments",
-    "url": "https://suvirbhargav.github.io/claymaid/",
-    "score": 145,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "Detecting speech without AI in just 18 KiB of C",
-    "source": "Hacker News",
-    "description": "HN Score: 240 | 46 comments",
-    "url": "https://arxiv.org/abs/2612.49265",
-    "score": 240,
+    "description": "HN Score: 171 | 244 comments",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+    "score": 171,
     "date": "2027-01-02",
     "category": "AI News"
   },
   {
     "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
     "source": "Hacker News",
-    "description": "HN Score: 166 | 30 comments",
+    "description": "HN Score: 475 | 101 comments",
     "url": "https://spacexsi.com/legal/terms-of-service",
-    "score": 166,
+    "score": 475,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "source": "Hacker News",
+    "description": "HN Score: 407 | 209 comments",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "score": 407,
+    "date": "2027-01-02",
+    "category": "AI News"
+  },
+  {
+    "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+    "source": "Hacker News",
+    "description": "HN Score: 72 | 30 comments",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+    "score": 72,
     "date": "2027-01-02",
     "category": "AI News"
   },
   {
     "title": "River-1-Base: 2.66T-parameter open-weight model",
     "source": "Hacker News",
-    "description": "HN Score: 1117 | 269 comments",
+    "description": "HN Score: 1147 | 274 comments",
     "url": "https://river.ai/river-1-base",
-    "score": 1117,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "The frustrations of Show HN in the AI age",
-    "source": "Hacker News",
-    "description": "HN Score: 400 | 239 comments",
-    "url": "https://timjansen.id/p/feed/post/21",
-    "score": 400,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "Newer Claude seems more willing to implement user tracking",
-    "source": "Hacker News",
-    "description": "HN Score: 312 | 111 comments",
-    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-    "score": 312,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "localhost has automatic subdomains",
-    "source": "Hacker News",
-    "description": "HN Score: 975 | 214 comments",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "score": 975,
-    "date": "2027-01-02",
-    "category": "AI News"
-  },
-  {
-    "title": "Public Domain Day 2027 in Literature",
-    "source": "Hacker News",
-    "description": "HN Score: 186 | 34 comments",
-    "url": "https://standardebooks.org/blog/public-domain-day-2027",
-    "score": 186,
+    "score": 1147,
     "date": "2027-01-02",
     "category": "AI News"
   }
